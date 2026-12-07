@@ -36,16 +36,18 @@ h1,h2,p{margin:0}
 .top .back{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);padding:12px 4px}
 
 .app{flex:1;min-height:0;display:flex;flex-direction:column}
-/* 252px = the bar, header, tabs and one row of swatches. Never smaller than 60% of the screen width, never wider than the screen. */
-.stage{position:relative;flex:none;height:clamp(60vw,calc(100svh - 252px),125vw);display:flex;align-items:center;justify-content:center;background:#e9eceb;overflow:hidden}
-.stage .frame{position:relative;height:100%;aspect-ratio:4/5;max-width:100%}
-.stage img.poster,.stage canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;display:block}
+/* --reserve = the bar, header, tabs and one row of swatches, so they stay on screen under the picture.
+   Never smaller than 60% of the screen width, never taller than a full-width picture. */
+.stage{--reserve:218px;position:relative;flex:none;height:clamp(60vw,calc(100svh - var(--reserve)),125vw);display:flex;align-items:center;justify-content:center;
+  background:#e9eceb;overflow:hidden;container-type:size}
+/* Phones: the picture fills the width, trimming a little ceiling and floor rather than leaving grey bars at the sides.
+   At most 0.9 wide per 1 tall, which trims under 6% top and bottom; the glass starts 10% down, so it is never cut. */
+.stage .frame{position:relative;height:100%;width:min(100%,90cqh)}
+.stage img.poster,.stage canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
 .stage canvas{opacity:0;transition:opacity .35s var(--ease)}
 .stage canvas.ready{opacity:1}
-.tag{position:absolute;left:10px;bottom:10px;max-width:calc(100% - 20px);padding:6px 10px;background:rgba(16,20,23,.82);color:var(--lowiron);font-size:12px;letter-spacing:.06em;
-  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
-  backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);pointer-events:none}
-.tag b{font-weight:600;color:#fff}
+/* The choice label stays off the picture: screen readers still hear it, the bold swatch name shows it on screen. */
+.tag{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .busy{position:absolute;right:10px;top:10px;width:26px;height:26px;border:3px solid rgba(255,255,255,.55);border-top-color:var(--pop);border-radius:50%;
   animation:spin .8s linear infinite;opacity:0;transition:opacity .2s}
 .busy.on{opacity:1}
@@ -62,15 +64,16 @@ h1,h2,p{margin:0}
 .pick{padding:10px 0 4px}
 .pick .now{display:none;padding:0 14px 8px;font-size:13px;color:var(--ink2);min-height:26px}   /* phones: the picture's label and the bold swatch already say it */
 .pick .now b{font-weight:600;color:var(--ink)}
-.chips{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x proximity;padding:2px 14px 10px;scrollbar-width:none}
+/* Phone swatches are 54px; wide screens go back to 76px in the media query at the bottom. */
+.chips{display:flex;gap:4px;overflow-x:auto;scroll-snap-type:x proximity;padding:3px 10px 8px;scrollbar-width:none}
 .chips::-webkit-scrollbar{display:none}
-.chip{flex:none;width:76px;scroll-snap-align:start;border:0;background:none;padding:0;cursor:pointer;text-align:center}
-.chip .sw{position:relative;width:76px;height:76px;border:1px solid rgba(16,20,23,.18);overflow:hidden;background:var(--tint);display:grid;place-items:center}
-.chip .lb{display:block;margin-top:5px;font-size:11.5px;line-height:1.2;color:var(--ink2);overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
-.chip[aria-checked="true"] .sw{outline:3px solid var(--pop);outline-offset:2px}
+.chip{flex:none;width:68px;scroll-snap-align:start;border:0;background:none;padding:0;cursor:pointer;text-align:center}
+.chip .sw{position:relative;width:54px;height:54px;margin:0 auto;border:1px solid rgba(16,20,23,.18);overflow:hidden;background:var(--tint);display:grid;place-items:center}
+.chip .lb{display:block;margin-top:4px;font-size:10.5px;line-height:1.2;color:var(--ink2);overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.chip[aria-checked="true"] .sw{outline:2.5px solid var(--pop);outline-offset:2px}
 .chip[aria-checked="true"] .lb{color:var(--ink);font-weight:600}
-.chip:focus-visible .sw{outline:3px solid var(--seafoam);outline-offset:2px}
-.chip svg{width:56px;height:56px}
+.chip:focus-visible .sw{outline:2.5px solid var(--seafoam);outline-offset:2px}
+.chip svg{width:42px;height:42px}
 
 /* Labels never break; if both buttons can't fit side by side they stack, each full width. */
 .cta{display:flex;flex-wrap:wrap;gap:8px;padding:8px 14px 12px}
@@ -80,9 +83,10 @@ h1,h2,p{margin:0}
 .fine{padding:0 14px 10px;font-size:11px;color:var(--mute)}
 
 /* swatches */
-.metal{width:52px;height:52px;border-radius:50%;box-shadow:inset 0 -6px 10px rgba(0,0,0,.25),0 1px 2px rgba(0,0,0,.2)}
+.metal{width:38px;height:38px;border-radius:50%;box-shadow:inset 0 -5px 8px rgba(0,0,0,.25),0 1px 2px rgba(0,0,0,.2)}
 .tiles{position:absolute;inset:0}
-.pane{position:absolute;inset:8px 14px;border:1px solid rgba(255,255,255,.7);box-shadow:inset 0 0 0 1px rgba(16,20,23,.08)}
+.pane{position:absolute;inset:6px 10px;border:1px solid rgba(255,255,255,.7);box-shadow:inset 0 0 0 1px rgba(16,20,23,.08)}
+.same{position:absolute;left:0;right:0;bottom:0;height:16px;background:rgba(16,20,23,.7);color:#fff;font-size:8.5px;line-height:16px;letter-spacing:.08em}
 .g-clear{background:rgba(160,210,190,.10);border-right:3px solid rgba(70,140,110,.55)}
 .g-low_iron{background:rgba(230,245,242,.06);border-right:3px solid rgba(140,200,195,.55)}
 .g-etched{background:rgba(250,252,252,.55);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)}
@@ -100,7 +104,16 @@ h1,h2,p{margin:0}
   body{font-size:17px;height:100svh;overflow:hidden}
   .app{flex-direction:row}
   .stage{flex:1.3;height:auto;min-height:0}
+  .stage .frame{width:auto;aspect-ratio:4/5;max-width:100%}
   .pick .now{display:block}
+  .chips{gap:10px;padding:2px 14px 10px}
+  .chip{width:76px}
+  .chip .sw{width:76px;height:76px}
+  .chip .lb{margin-top:5px;font-size:11.5px}
+  .chip svg{width:56px;height:56px}
+  .metal{width:52px;height:52px}
+  .pane{inset:8px 14px}
+  .same{height:22px;font-size:10px;line-height:22px}
   .cta a,.cta button{font-stretch:112%;letter-spacing:.08em}
   .sheet{flex:1;max-width:520px;border-top:0;border-left:1px solid var(--rule);display:flex;flex-direction:column;overflow-y:auto}
   .chips{flex-wrap:wrap;overflow:visible}
@@ -221,7 +234,7 @@ function swatchHTML(g, o) {
   if (g.opt === 'wall') return `<span class="tiles" style="background:${tileBg(o.id, o.swatch)}"></span>`;
   if (g.opt === 'floor') {
     const w = o.id === 'same' ? find(GROUPS[6], state.wall) : o;
-    return `<span class="tiles" style="background:${tileBg(w.id, w.swatch)}"></span>` + (o.id === 'same' ? '<span class="pane" style="inset:auto 0 0 0;height:22px;background:rgba(16,20,23,.7);border:0;color:#fff;font-size:10px;line-height:22px;letter-spacing:.08em">SAME</span>' : '');
+    return `<span class="tiles" style="background:${tileBg(w.id, w.swatch)}"></span>` + (o.id === 'same' ? '<span class="same">SAME</span>' : '');
   }
   if (g.opt === 'glass') {
     const wall = find(GROUPS[6], state.wall);
