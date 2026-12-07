@@ -1,0 +1,508 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Design your shower · Cutting Edge Glass</title>
+<meta name="description" content="Pick the glass, hardware, finish and tile, and see your shower before we build it.">
+<meta property="og:title" content="Design your shower · Cutting Edge Glass">
+<meta property="og:image" content="poster.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+<style>
+/* Same palette and type as the showers site. */
+:root{
+  --bg:#F5F8F7; --paper:#FFFFFF; --tint:#E3EEEC; --ink:#101417; --ink2:#4A5359; --mute:#5D676C; --rule:#C5D1CF;
+  --grout:#D3DDDB; --seafoam:#7FB0B5; --pop:#FF5A6E; --pop-text:#C42340; --lowiron:#E6F0EE;
+  --display:'Archivo','Helvetica Neue',Arial,sans-serif; --sans:'Jost','Futura','Century Gothic',system-ui,sans-serif;
+  --ease:cubic-bezier(.2,.7,.1,1);
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.4;-webkit-font-smoothing:antialiased;
+  display:flex;flex-direction:column;height:100svh;overflow:hidden}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit}
+h1,h2,p{margin:0}
+
+.mockbar{flex:none;padding:3px 12px;background:var(--ink);color:var(--lowiron);font-size:11px;letter-spacing:.08em;text-transform:uppercase;text-align:center}
+.top{flex:none;display:flex;align-items:center;justify-content:space-between;gap:10px;height:54px;padding:0 14px;background:rgba(245,248,247,.96);border-bottom:1px solid var(--rule)}
+.top .logo img{height:28px;width:auto;display:block}
+.top .back{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);padding:12px 4px}
+
+.app{flex:1;min-height:0;display:flex;flex-direction:column}
+.stage{position:relative;flex:1;min-height:0;display:flex;align-items:center;justify-content:center;background:#e9eceb;overflow:hidden}
+.stage .frame{position:relative;height:100%;aspect-ratio:4/5;max-width:100%}
+.stage img.poster,.stage canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;display:block}
+.stage canvas{opacity:0;transition:opacity .35s var(--ease)}
+.stage canvas.ready{opacity:1}
+.tag{position:absolute;left:10px;bottom:10px;max-width:calc(100% - 20px);padding:6px 10px;background:rgba(16,20,23,.82);color:var(--lowiron);font-size:12px;letter-spacing:.06em;
+  backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);pointer-events:none}
+.tag b{font-weight:600;color:#fff}
+.busy{position:absolute;right:10px;top:10px;width:26px;height:26px;border:3px solid rgba(255,255,255,.55);border-top-color:var(--pop);border-radius:50%;
+  animation:spin .8s linear infinite;opacity:0;transition:opacity .2s}
+.busy.on{opacity:1}
+@keyframes spin{to{transform:rotate(360deg)}}
+.zoom{position:absolute;right:10px;bottom:10px;width:40px;height:40px;border:0;background:rgba(16,20,23,.82);color:#fff;display:grid;place-items:center;cursor:pointer}
+
+.sheet{flex:none;background:var(--paper);border-top:1px solid var(--rule);padding-bottom:env(safe-area-inset-bottom)}
+.tabs{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;padding:0 8px;border-bottom:1px solid var(--rule)}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button{flex:none;border:0;background:none;padding:12px 10px 10px;font-family:var(--display);font-weight:700;font-stretch:112%;font-size:13px;letter-spacing:.02em;
+  color:var(--mute);border-bottom:3px solid transparent;cursor:pointer;white-space:nowrap}
+.tabs button[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--pop)}
+.tabs button[hidden]{display:none}
+.pick{padding:10px 0 4px}
+.pick .now{padding:0 14px 8px;font-size:13px;color:var(--ink2);min-height:26px}
+.pick .now b{font-weight:600;color:var(--ink)}
+.chips{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x proximity;padding:2px 14px 10px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;width:76px;scroll-snap-align:start;border:0;background:none;padding:0;cursor:pointer;text-align:center}
+.chip .sw{position:relative;width:76px;height:76px;border:1px solid rgba(16,20,23,.18);overflow:hidden;background:var(--tint);display:grid;place-items:center}
+.chip .lb{display:block;margin-top:5px;font-size:11.5px;line-height:1.2;color:var(--ink2);overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.chip[aria-checked="true"] .sw{outline:3px solid var(--pop);outline-offset:2px}
+.chip[aria-checked="true"] .lb{color:var(--ink);font-weight:600}
+.chip:focus-visible .sw{outline:3px solid var(--seafoam);outline-offset:2px}
+.chip svg{width:56px;height:56px}
+
+.cta{display:flex;gap:8px;padding:8px 14px 12px}
+.cta a,.cta button{flex:1;min-height:48px;display:flex;align-items:center;justify-content:center;gap:8px;border:1.5px solid var(--ink);background:var(--paper);
+  font-family:var(--display);font-weight:800;font-stretch:112%;font-size:13px;letter-spacing:.08em;text-transform:uppercase;cursor:pointer}
+.cta .go{background:var(--pop);border-color:var(--pop);color:var(--ink)}
+.fine{padding:0 14px 10px;font-size:11px;color:var(--mute)}
+
+/* swatches */
+.metal{width:52px;height:52px;border-radius:50%;box-shadow:inset 0 -6px 10px rgba(0,0,0,.25),0 1px 2px rgba(0,0,0,.2)}
+.tiles{position:absolute;inset:0}
+.pane{position:absolute;inset:8px 14px;border:1px solid rgba(255,255,255,.7);box-shadow:inset 0 0 0 1px rgba(16,20,23,.08)}
+.g-clear{background:rgba(160,210,190,.10);border-right:3px solid rgba(70,140,110,.55)}
+.g-low_iron{background:rgba(230,245,242,.06);border-right:3px solid rgba(140,200,195,.55)}
+.g-etched{background:rgba(250,252,252,.55);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)}
+.g-fluted{background:repeating-linear-gradient(90deg,rgba(255,255,255,.35) 0 2px,rgba(255,255,255,.05) 2px 5px);backdrop-filter:blur(2px);-webkit-backdrop-filter:blur(2px)}
+.g-reeded{background:repeating-linear-gradient(90deg,rgba(255,255,255,.35) 0 1px,rgba(255,255,255,.05) 1px 3px);backdrop-filter:blur(1.5px);-webkit-backdrop-filter:blur(1.5px)}
+.g-rain{background:radial-gradient(circle at 30% 40%,rgba(255,255,255,.4) 0 1px,transparent 2px) 0 0/5px 7px,rgba(255,255,255,.18);backdrop-filter:blur(1.5px);-webkit-backdrop-filter:blur(1.5px)}
+.g-grey{background:rgba(70,74,78,.55)}
+.g-bronze{background:rgba(130,88,50,.5)}
+.g-band{background:linear-gradient(transparent 0 34%,rgba(250,252,252,.7) 34% 64%,transparent 64%)}
+.g-gradient{background:linear-gradient(0deg,rgba(250,252,252,.8),rgba(250,252,252,.5) 45%,transparent 75%)}
+
+@media (min-width:900px){
+  body{font-size:17px}
+  .app{flex-direction:row}
+  .stage{flex:1.3}
+  .sheet{flex:1;max-width:520px;border-top:0;border-left:1px solid var(--rule);display:flex;flex-direction:column;overflow-y:auto}
+  .chips{flex-wrap:wrap;overflow:visible}
+  .pick{flex:1}
+}
+@media (prefers-reduced-motion:reduce){.stage canvas{transition:none}.busy{animation:none}}
+</style>
+</head>
+<body>
+<div class="mockbar" role="note">Mockup for review · Renderings are close approximations</div>
+<div class="top">
+  <a class="logo" href="../"><img src="../img/logo-dark.png" alt="Cutting Edge Glass, back to the site"></a>
+  <a class="back" href="../">← Site</a>
+</div>
+
+<main class="app">
+  <div class="stage" id="stage">
+    <div class="frame" id="frame">
+      <img class="poster" id="poster" src="poster.webp" alt="">
+      <canvas id="cv" role="img" aria-label="Your shower"></canvas>
+      <div class="tag" id="tag" aria-live="polite"></div>
+      <div class="busy" id="busy" aria-hidden="true"></div>
+    </div>
+  </div>
+
+  <section class="sheet" aria-label="Design choices">
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <div class="pick">
+      <p class="now" id="now"></p>
+      <div class="chips" id="chips" role="radiogroup"></div>
+    </div>
+    <p class="fine" id="fine">Hardware follows C.R. Laurence lines. Exact parts and finishes are confirmed when we measure.</p>
+    <div class="cta">
+      <button type="button" id="save">Save picture</button>
+      <a class="go" id="text" href="#">Text this design</a>
+    </div>
+  </section>
+</main>
+
+<script>
+(() => {
+const SHOP_SMS = '+19734040896';
+const GROUPS = [
+  {key: 'style',  tab: 'Style',    opt: 'style'},
+  {key: 'glass',  tab: 'Glass',    opt: 'glass'},
+  {key: 'finish', tab: 'Finish',   opt: 'finish', title: 'Hardware finish'},
+  {key: 'hinge',  tab: 'Hinges',   opt: 'hinge'},
+  {key: 'handle', tab: 'Handle',   opt: 'handle'},
+  {key: 'frame',  tab: 'Frame',    opt: 'finish', title: 'Frame finish', when: s => s.style === 'framed' || s.style === 'grid'},
+  {key: 'wall',   tab: 'Walls',    opt: 'wall'},
+  {key: 'floor',  tab: 'Floor',    opt: 'floor'},
+];
+const SHORT = {
+  style: {clamps: 'Frameless, clamps', channel: 'Frameless, U-channel', framed: 'Slim frame', grid: 'Frame with grid'},
+  hinge: {geneva: 'Geneva', pinnacle: 'Pinnacle', cologne: 'Cologne', melbourne: 'Melbourne'},
+  handle: {lp8x8: '8 in ladder pull', lp36: '24 in ladder pull', square: 'Square pull', cpull: '6 in C pull', knob: 'Knob'},
+};
+const DEFAULT = {style: 'clamps', glass: 'low_iron', finish: 'SB', hinge: 'geneva', handle: 'lp8x8', frame: 'MBL', wall: 'zellige_white', floor: 'stone_24'};
+const BLUR = {none: 0, etch: 1, flute: 2, reed: 3, rain: 4};
+
+let man, state = {...DEFAULT}, active = 'glass';
+const $ = id => document.getElementById(id);
+
+const opts = (g) => man.options[g.opt];
+const find = (g, id) => opts(g).find(o => o.id === id);
+const plain = (label) => label.replace(/\s*\([^)]*\)\s*$/, '');
+function shortLabel(g, o) {
+  return (SHORT[g.opt] && SHORT[g.opt][o.id]) || plain(o.label).replace(/^CRL /, '');
+}
+
+// ----------------------------------------------------------------------------- swatches
+const TILE_PAT = {
+  zellige_white: 'z', zellige_sage: 'zv', zellige_terracotta: 'z', calacatta: 'm', onyx: 'm', microcement: 'c',
+  subway_white: 's', green_stack: 'v', stone_24: 'L', checker: 'k', marble_mosaic: 'x', same: 'same'};
+function tileBg(id, sw) {
+  const [a, b] = sw || ['#ccc', '#999'];
+  const grout = 'rgba(255,255,255,.55)';
+  const grid = (w, h) => `linear-gradient(${grout} 1px,transparent 1px) 0 0/${w}px ${h}px,linear-gradient(90deg,${grout} 1px,transparent 1px) 0 0/${w}px ${h}px`;
+  switch (TILE_PAT[id]) {
+    case 'z': return `${grid(19, 19)},conic-gradient(from 20deg,${a},${b},${a},${b},${a}) 0 0/38px 38px`;
+    case 'zv': return `${grid(10, 28)},conic-gradient(from 20deg,${a},${b},${a},${b},${a}) 0 0/30px 56px`;
+    case 'm': return `linear-gradient(115deg,${a} 0 38%,${b} 40%,${a} 44% 66%,${b} 68%,${a} 71%)`;
+    case 'c': return `radial-gradient(circle at 30% 30%,${a},transparent 60%),radial-gradient(circle at 70% 80%,${b},transparent 55%),${a}`;
+    case 's': return `linear-gradient(${grout} 1px,transparent 1px) 0 0/24px 12px,linear-gradient(90deg,${grout} 1px,transparent 1px) 0 0/24px 24px,linear-gradient(90deg,${grout} 1px,transparent 1px) 12px 12px/24px 24px,${a}`;
+    case 'v': return `${grid(10, 40)},${a}`;
+    case 'L': return `${grid(38, 38)},${a}`;
+    case 'k': return `conic-gradient(${a} 25%,${b} 0 50%,${a} 0 75%,${b} 0) 0 0/26px 26px`;
+    case 'x': return `${grid(9, 9)},conic-gradient(from 45deg,${a},${b},${a}) 0 0/18px 18px`;
+    default: return a;
+  }
+}
+function metalBg(o) {
+  const c = o.swatch;
+  const matte = /Matte Black|Oil Rubbed/.test(o.label);
+  const polished = /Polished/.test(o.label);
+  if (matte) return `radial-gradient(circle at 35% 30%,rgba(255,255,255,.14),transparent 45%),${c}`;
+  const shine = polished ? 'rgba(255,255,255,.95)' : 'rgba(255,255,255,.5)';
+  const brush = polished ? '' : 'repeating-linear-gradient(90deg,rgba(255,255,255,.07) 0 1px,transparent 1px 3px),';
+  return `${brush}radial-gradient(circle at 32% 28%,${shine} 0,${c} 38%,${c} 62%,rgba(0,0,0,.45) 100%),${c}`;
+}
+const SVG = {
+  clamps: '<rect x="8" y="6" width="22" height="44" fill="#e3eeec" stroke="#101417"/><rect x="32" y="8" width="16" height="42" fill="#e3eeec" stroke="#101417"/><rect x="5" y="14" width="5" height="5" fill="#101417"/><rect x="5" y="38" width="5" height="5" fill="#101417"/><rect x="47" y="13" width="5" height="6" fill="#101417"/><rect x="47" y="38" width="5" height="6" fill="#101417"/>',
+  channel: '<rect x="8" y="6" width="22" height="44" fill="#e3eeec" stroke="#101417"/><rect x="32" y="8" width="16" height="42" fill="#e3eeec" stroke="#101417"/><path d="M6 6v46h26" fill="none" stroke="#101417" stroke-width="3"/><rect x="47" y="13" width="5" height="6" fill="#101417"/><rect x="47" y="38" width="5" height="6" fill="#101417"/>',
+  framed: '<rect x="8" y="6" width="22" height="44" fill="#e3eeec" stroke="#101417" stroke-width="3"/><rect x="32" y="8" width="16" height="42" fill="#e3eeec" stroke="#101417" stroke-width="3"/>',
+  grid: '<rect x="8" y="6" width="22" height="44" fill="#e3eeec" stroke="#101417" stroke-width="3"/><rect x="32" y="8" width="16" height="42" fill="#e3eeec" stroke="#101417" stroke-width="3"/><path d="M8 20h22M8 35h22M32 22h16M32 36h16" stroke="#101417" stroke-width="2.5"/>',
+  geneva: '<rect x="10" y="16" width="10" height="24" fill="#101417"/><rect x="20" y="20" width="26" height="16" fill="#5D676C"/>',
+  pinnacle: '<rect x="10" y="15" width="10" height="26" rx="3" fill="#101417"/><rect x="20" y="19" width="27" height="18" rx="4" fill="#5D676C"/>',
+  cologne: '<rect x="10" y="14" width="11" height="28" rx="5" fill="#101417"/><rect x="21" y="18" width="27" height="20" rx="8" fill="#5D676C"/>',
+  melbourne: '<rect x="11" y="17" width="9" height="22" fill="#101417"/><rect x="20" y="21" width="24" height="14" fill="#5D676C"/>',
+  lp8x8: '<rect x="30" y="8" width="5" height="40" rx="2.5" fill="#101417"/><rect x="20" y="16" width="10" height="4" fill="#5D676C"/><rect x="20" y="36" width="10" height="4" fill="#5D676C"/><path d="M18 4v48" stroke="#7FB0B5" stroke-width="2"/>',
+  lp36: '<rect x="30" y="2" width="6" height="52" rx="3" fill="#101417"/><rect x="20" y="8" width="10" height="4" fill="#5D676C"/><rect x="20" y="44" width="10" height="4" fill="#5D676C"/><path d="M18 0v56" stroke="#7FB0B5" stroke-width="2"/>',
+  square: '<rect x="30" y="8" width="6" height="40" fill="#101417"/><rect x="20" y="16" width="10" height="4" fill="#5D676C"/><rect x="20" y="36" width="10" height="4" fill="#5D676C"/><path d="M18 4v48" stroke="#7FB0B5" stroke-width="2"/>',
+  cpull: '<path d="M20 18h12v20H20" fill="none" stroke="#101417" stroke-width="5"/><path d="M18 4v48" stroke="#7FB0B5" stroke-width="2"/>',
+  knob: '<circle cx="34" cy="28" r="9" fill="#101417"/><rect x="20" y="26" width="6" height="4" fill="#5D676C"/><path d="M18 4v48" stroke="#7FB0B5" stroke-width="2"/>',
+};
+function swatchHTML(g, o) {
+  if (g.opt === 'finish') return `<span class="metal" style="background:${metalBg(o)}"></span>`;
+  if (g.opt === 'wall') return `<span class="tiles" style="background:${tileBg(o.id, o.swatch)}"></span>`;
+  if (g.opt === 'floor') {
+    const w = o.id === 'same' ? find(GROUPS[6], state.wall) : o;
+    return `<span class="tiles" style="background:${tileBg(w.id, w.swatch)}"></span>` + (o.id === 'same' ? '<span class="pane" style="inset:auto 0 0 0;height:22px;background:rgba(16,20,23,.7);border:0;color:#fff;font-size:10px;line-height:22px;letter-spacing:.08em">SAME</span>' : '');
+  }
+  if (g.opt === 'glass') {
+    const wall = find(GROUPS[6], state.wall);
+    return `<span class="tiles" style="background:${tileBg(wall.id, wall.swatch)}"></span><span class="pane g-${o.id}"></span>`;
+  }
+  return `<svg viewBox="0 0 56 56" aria-hidden="true">${SVG[o.id] || ''}</svg>`;
+}
+
+// ----------------------------------------------------------------------------- sheet
+function visibleGroups() { return GROUPS.filter(g => !g.when || g.when(state)); }
+function buildTabs() {
+  const tabs = $('tabs'); tabs.innerHTML = '';
+  for (const g of GROUPS) {
+    const b = document.createElement('button');
+    b.type = 'button'; b.setAttribute('role', 'tab'); b.textContent = g.tab; b.dataset.key = g.key;
+    b.hidden = !!(g.when && !g.when(state));
+    b.setAttribute('aria-selected', g.key === active);
+    b.onclick = () => { active = g.key; buildTabs(); buildChips(); b.scrollIntoView({inline: 'nearest', block: 'nearest'}); };
+    tabs.appendChild(b);
+  }
+}
+function buildChips() {
+  const g = GROUPS.find(x => x.key === active);
+  const box = $('chips'); box.innerHTML = '';
+  box.setAttribute('aria-label', g.title || g.tab);
+  for (const o of opts(g)) {
+    const b = document.createElement('button');
+    b.type = 'button'; b.className = 'chip'; b.setAttribute('role', 'radio');
+    b.setAttribute('aria-checked', state[g.key] === o.id);
+    b.title = plain(o.label);
+    b.innerHTML = `<span class="sw">${swatchHTML(g, o)}</span><span class="lb">${shortLabel(g, o)}</span>`;
+    b.onclick = () => choose(g.key, o.id);
+    box.appendChild(b);
+  }
+  const cur = box.querySelector('[aria-checked="true"]');
+  if (cur) cur.scrollIntoView({inline: 'center', block: 'nearest'});
+  const o = find(g, state[g.key]);
+  $('now').innerHTML = `${g.title || g.tab}: <b>${plain(o.label)}</b>`;
+  $('tag').innerHTML = `<b>${g.title || g.tab}</b> · ${shortLabel(g, o)}`;
+}
+function choose(key, id) {
+  state[key] = id;
+  if (!GROUPS.find(g => g.key === active).when?.(state) && GROUPS.find(g => g.key === active).when) active = 'style';
+  buildTabs(); buildChips(); updateLinks(); draw();
+  history.replaceState(null, '', '#' + Object.entries(state).map(([k, v]) => k + '=' + v).join('&'));
+}
+function summary() {
+  const lab = (k, opt) => plain(man.options[opt].find(o => o.id === state[k]).label);
+  const style = SHORT.style[state.style];
+  const frame = (state.style === 'framed' || state.style === 'grid') ? `, ${lab('frame', 'finish')} frame` : '';
+  const floor = state.floor === 'same' ? 'the same tile on the floor' : `${lab('floor', 'floor')} floor`;
+  return `${style}${frame}, ${lab('glass', 'glass')} glass, ${lab('finish', 'finish')} hardware with ${SHORT.hinge[state.hinge]} hinges and a ${SHORT.handle[state.handle].toLowerCase()}, ${lab('wall', 'wall')} walls, ${floor}`;
+}
+function updateLinks() {
+  const body = `Hi, I designed a shower on your site: ${summary()}. ${location.href.split('#')[0]}#${Object.entries(state).map(([k, v]) => k + '=' + v).join('&')} Could I get an estimate?`;
+  $('text').href = `sms:${SHOP_SMS}?&body=${encodeURIComponent(body)}`;
+}
+
+// ----------------------------------------------------------------------------- WebGL stacking
+const cv = $('cv');
+const gl = cv.getContext('webgl2', {preserveDrawingBuffer: true, antialias: false, premultipliedAlpha: false});
+const VS = `#version 300 es
+in vec2 p; out vec2 uv; void main(){ uv = p * 0.5 + 0.5; gl_Position = vec4(p, 0.0, 1.0); }`;
+const COMMON = `#version 300 es
+precision highp float;
+in vec2 uv; out vec4 o;
+uniform vec2 uSize; uniform float uHead;
+vec3 dec(vec3 c){ return mix(c / 12.92, pow((c + 0.055) / 1.055, vec3(2.4)), step(0.04045, c)); }
+vec3 enc(vec3 l){ l = clamp(l, 0.0, 1.0); return mix(l * 12.92, 1.055 * pow(l, vec3(1.0 / 2.4)) - 0.055, step(0.0031308, l)); }
+vec4 part(sampler2D t, vec4 r, vec2 p){
+  vec2 l = (p - r.xy) / r.zw;
+  if (r.z <= 0.0 || l.x < 0.0 || l.y < 0.0 || l.x > 1.0 || l.y > 1.0) return vec4(0.0);
+  vec4 c = texture(t, l); return vec4(dec(c.rgb) * uHead, c.a);
+}`;
+// pass 1: the room, then every metal part as seen with no glass
+const FS1 = COMMON + `
+uniform sampler2D uBase, uP0, uP1, uP2, uP3; uniform vec4 uR0, uR1, uR2, uR3;
+vec3 over(vec4 c, vec3 a){ return c.rgb + a * (1.0 - c.a); }
+void main(){
+  vec2 tc = vec2(uv.x, 1.0 - uv.y); vec2 p = tc * uSize;
+  vec3 a = dec(texture(uBase, tc).rgb) * uHead;
+  a = over(part(uP0, uR0, p), a); a = over(part(uP1, uR1, p), a);
+  a = over(part(uP2, uR2, p), a); a = over(part(uP3, uR3, p), a);
+  o = vec4(enc(a / uHead), 1.0);
+}`;
+// pass 2: the glass (tint, blur, reflections), then what sits in front of it, then the film look (AgX)
+const FS2 = COMMON + `
+uniform sampler2D uA, uT, uRf, uM, uF0, uF1, uF2, uF3; uniform vec4 uR0, uR1, uR2, uR3;
+uniform int uBlur; uniform float uPow, uSat;
+vec3 A(vec2 u, float lod){ return dec(textureLod(uA, u, lod).rgb) * uHead; }
+vec3 agxCurve(vec3 x){ vec3 x2 = x * x; vec3 x4 = x2 * x2;
+  return 15.5 * x4 * x2 - 40.14 * x4 * x + 31.96 * x4 - 6.868 * x2 * x + 0.4298 * x2 + 0.1191 * x - 0.00232; }
+vec3 agx(vec3 v){
+  const mat3 m = mat3(0.842479062253094, 0.0423282422610123, 0.0423756549057051,
+                      0.0784335999999992, 0.878468636469772, 0.0784336,
+                      0.0792237451477643, 0.0791661274605434, 0.879142973793104);
+  const mat3 mi = mat3(1.19687900512017, -0.0528968517574562, -0.0529716355144438,
+                       -0.0980208811401368, 1.15190312990417, -0.0980434501171241,
+                       -0.0990297440797205, -0.0989611768448433, 1.15107367264116);
+  const float lo = -12.47393, hi = 4.026069;
+  v = m * max(v, vec3(1e-10));
+  v = clamp(log2(v), lo, hi); v = (v - lo) / (hi - lo);
+  v = agxCurve(v);
+  float l = dot(v, vec3(0.2126, 0.7152, 0.0722));
+  v = pow(max(v, vec3(0.0)), vec3(uPow));
+  v = l + uSat * (v - l);
+  return clamp(mi * v, 0.0, 1.0);
+}
+vec3 under(vec4 c, vec3 a, float k){ return mix(a, c.rgb + a * (1.0 - c.a), k); }
+void main(){
+  vec2 tc = vec2(uv.x, 1.0 - uv.y); vec2 p = tc * uSize;
+  vec4 m = texture(uM, tc); float cov = m.r, amt = m.g * m.r;
+  vec3 a = A(uv, 0.0);
+  float s = uSize.x / 1080.0; vec2 px = 1.0 / uSize;
+  if (uBlur > 0 && amt > 0.003) {
+    vec3 b = vec3(0.0); float n = 0.0;
+    if (uBlur == 1) {            // acid-etched: a wide soft glow of whatever is behind
+      for (int i = 0; i < 28; i++) { float an = float(i) * 2.39996; float r = sqrt((float(i) + 0.5) / 28.0) * 70.0 * s;
+        b += A(uv + vec2(cos(an), sin(an)) * r * px, 3.2 * min(s * 1.6, 1.0) + 0.3); n += 1.0; }
+    } else if (uBlur == 2 || uBlur == 3) {   // fluted / reeded: smeared sideways, sharp up and down
+      float w = (uBlur == 2 ? 46.0 : 26.0) * s;
+      for (int i = 0; i < 20; i++) { float t = (float(i) / 19.0 - 0.5) * 2.0;
+        b += A(uv + vec2(t * w * px.x, 0.0), 1.0); n += 1.0; }
+    } else {                     // rain: rippled and softened
+      vec2 d = vec2(sin(p.y * 0.23 / s + sin(p.x * 0.05 / s) * 3.0), cos(p.x * 0.19 / s + sin(p.y * 0.07 / s) * 2.0)) * 5.0 * s;
+      for (int i = 0; i < 12; i++) { float an = float(i) * 2.39996; float r = sqrt((float(i) + 0.5) / 12.0) * 11.0 * s;
+        b += A(uv + (d + vec2(cos(an), sin(an)) * r) * px, 1.2); n += 1.0; }
+    }
+    a = mix(a, b / n, clamp(amt, 0.0, 1.0));
+  }
+  vec3 T = dec(texture(uT, tc).rgb);
+  vec3 Rf = dec(texture(uRf, tc).rgb) * uHead;
+  vec3 c = a * T + Rf;
+  c = under(part(uF0, uR0, p), c, cov); c = under(part(uF1, uR1, p), c, cov);
+  c = under(part(uF2, uR2, p), c, cov); c = under(part(uF3, uR3, p), c, cov);
+  o = vec4(agx(c), 1.0);
+}`;
+
+function compile(src, type) {
+  const sh = gl.createShader(type); gl.shaderSource(sh, src); gl.compileShader(sh);
+  if (!gl.getShaderParameter(sh, gl.COMPILE_STATUS)) throw new Error(gl.getShaderInfoLog(sh));
+  return sh;
+}
+function program(fs) {
+  const pr = gl.createProgram();
+  gl.attachShader(pr, compile(VS, gl.VERTEX_SHADER)); gl.attachShader(pr, compile(fs, gl.FRAGMENT_SHADER));
+  gl.bindAttribLocation(pr, 0, 'p'); gl.linkProgram(pr);
+  if (!gl.getProgramParameter(pr, gl.LINK_STATUS)) throw new Error(gl.getProgramInfoLog(pr));
+  const u = {}; const n = gl.getProgramParameter(pr, gl.ACTIVE_UNIFORMS);
+  for (let i = 0; i < n; i++) { const name = gl.getActiveUniform(pr, i).name; u[name] = gl.getUniformLocation(pr, name); }
+  return {pr, u};
+}
+
+let P1, P2, fbo, fboTex, blank;
+const cache = new Map();     // src -> texture, most recent last
+const CACHE_MAX = 48;
+
+function makeTex(w, h, data) {
+  const t = gl.createTexture(); gl.bindTexture(gl.TEXTURE_2D, t);
+  gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA8, w, h, 0, gl.RGBA, gl.UNSIGNED_BYTE, data);
+  gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR);
+  gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
+  gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE);
+  gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+  return t;
+}
+function setup() {
+  const [W, H] = man.size;
+  cv.width = W; cv.height = H;
+  P1 = program(FS1); P2 = program(FS2);
+  const buf = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, buf);
+  gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 3, -1, -1, 3]), gl.STATIC_DRAW);
+  gl.enableVertexAttribArray(0); gl.vertexAttribPointer(0, 2, gl.FLOAT, false, 0, 0);
+  fboTex = makeTex(W, H, null);
+  gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR_MIPMAP_LINEAR);
+  fbo = gl.createFramebuffer(); gl.bindFramebuffer(gl.FRAMEBUFFER, fbo);
+  gl.framebufferTexture2D(gl.FRAMEBUFFER, gl.COLOR_ATTACHMENT0, gl.TEXTURE_2D, fboTex, 0);
+  gl.bindFramebuffer(gl.FRAMEBUFFER, null);
+  blank = makeTex(1, 1, new Uint8Array([0, 0, 0, 0]));
+}
+function loadTex(src) {
+  if (cache.has(src)) { const t = cache.get(src); cache.delete(src); cache.set(src, t); return t; }
+  const pr = new Promise((res, rej) => {
+    const img = new Image(); img.decoding = 'async';
+    img.onload = () => {
+      const t = gl.createTexture(); gl.bindTexture(gl.TEXTURE_2D, t);
+      gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL, false);
+      gl.pixelStorei(gl.UNPACK_COLORSPACE_CONVERSION_WEBGL, gl.NONE);
+      gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL, false);
+      gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA8, gl.RGBA, gl.UNSIGNED_BYTE, img);
+      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR);
+      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
+      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE);
+      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+      res(t);
+    };
+    img.onerror = () => { cache.delete(src); rej(new Error('missing ' + src)); };
+    img.src = src + (man && man.stamp ? '?v=' + man.stamp : '');
+  });
+  cache.set(src, pr);
+  while (cache.size > CACHE_MAX) {
+    const [k, v] = cache.entries().next().value; cache.delete(k);
+    v.then(t => gl.deleteTexture(t)).catch(() => {});
+  }
+  return pr;
+}
+function partKeys(s) {
+  const k = [`fixtures|std|${s.finish}`, `hinges|${s.hinge}|${s.finish}`];
+  if (s.style === 'clamps') k.push(`clamps|${s.hinge}|${s.finish}`);
+  else if (s.style === 'channel') k.push(`channel|std|${s.finish}`);
+  else k.push(`frame|${s.style}|${s.frame}`);
+  k.push(`handle|${s.handle}|${s.finish}`);
+  return k;
+}
+let drawSeq = 0;
+async function draw() {
+  if (!gl || !P1) return;
+  const seq = ++drawSeq; const s = {...state};
+  $('busy').classList.add('on');
+  try {
+    const g = man.glass[s.glass];
+    const parts = partKeys(s).map(k => man.parts[k]).filter(Boolean);
+    const [base, T, Rf, M, ...ps] = await Promise.all([
+      loadTex(man.base[`${s.wall}|${s.floor}`]), loadTex(g.t), loadTex(g.r), loadTex(g.m),
+      ...parts.map(p => loadTex(p.full.src)), ...parts.map(p => loadTex(p.front.src))]);
+    if (seq !== drawSeq) return;
+    const full = ps.slice(0, parts.length), front = ps.slice(parts.length);
+    const [W, H] = man.size;
+    const bind = (P, name, tex, unit) => { gl.activeTexture(gl.TEXTURE0 + unit); gl.bindTexture(gl.TEXTURE_2D, tex); gl.uniform1i(P.u[name], unit); };
+    const rects = (P, list, texs, prefix, unit0) => {
+      for (let i = 0; i < 4; i++) {
+        const p = list[i];
+        bind(P, prefix + i, p ? texs[i] : blank, unit0 + i);
+        gl.uniform4fv(P.u['uR' + i], p ? p.rect : [0, 0, 0, 0]);
+      }
+    };
+    gl.viewport(0, 0, W, H);
+    // pass 1
+    gl.bindFramebuffer(gl.FRAMEBUFFER, fbo);
+    gl.useProgram(P1.pr);
+    gl.uniform2f(P1.u.uSize, W, H); gl.uniform1f(P1.u.uHead, man.headroom);
+    bind(P1, 'uBase', base, 0);
+    rects(P1, parts.map(p => p.full), full, 'uP', 1);
+    gl.drawArrays(gl.TRIANGLES, 0, 3);
+    gl.bindTexture(gl.TEXTURE_2D, fboTex); gl.generateMipmap(gl.TEXTURE_2D);
+    // pass 2
+    gl.bindFramebuffer(gl.FRAMEBUFFER, null);
+    gl.useProgram(P2.pr);
+    gl.uniform2f(P2.u.uSize, W, H); gl.uniform1f(P2.u.uHead, man.headroom);
+    gl.uniform1i(P2.u.uBlur, BLUR[g.blur] || 0);
+    gl.uniform1f(P2.u.uPow, LOOK.pow); gl.uniform1f(P2.u.uSat, LOOK.sat);
+    bind(P2, 'uA', fboTex, 0); bind(P2, 'uT', T, 1); bind(P2, 'uRf', Rf, 2); bind(P2, 'uM', M, 3);
+    rects(P2, parts.map(p => p.front), front, 'uF', 4);
+    gl.drawArrays(gl.TRIANGLES, 0, 3);
+    cv.classList.add('ready');
+  } catch (e) {
+    console.error(e);
+  } finally {
+    if (seq === drawSeq) $('busy').classList.remove('on');
+  }
+}
+const LOOK = {pow: 0.9, sat: 1.05};   // matched to Blender's own render of the default design (mean difference under 3 of 255)
+
+// ----------------------------------------------------------------------------- save
+$('save').onclick = () => {
+  cv.toBlob(async (blob) => {
+    const file = new File([blob], 'my-shower-cutting-edge-glass.jpg', {type: 'image/jpeg'});
+    if (navigator.canShare && navigator.canShare({files: [file]})) {
+      try { await navigator.share({files: [file], title: 'My shower', text: summary()}); return; } catch (e) { if (e.name === 'AbortError') return; }
+    }
+    const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = file.name; a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+  }, 'image/jpeg', 0.92);
+};
+
+// ----------------------------------------------------------------------------- start
+async function start() {
+  man = await (await fetch('manifest.json', {cache: 'no-cache'})).json();
+  const h = new URLSearchParams(location.hash.slice(1));
+  for (const g of GROUPS) {
+    const v = h.get(g.key);
+    if (v && man.options[g.opt].some(o => o.id === v)) state[g.key] = v;
+  }
+  buildTabs(); buildChips(); updateLinks();
+  if (!gl) { $('fine').textContent = 'This phone cannot show live previews, so the picture stays on our sample design.'; return; }
+  setup();
+  draw();
+}
+start();
+window.__designer = {state: () => state, choose, look: LOOK, draw};
+})();
+</script>
+</body>
+</html>

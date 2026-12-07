@@ -1,0 +1,4134 @@
+{
+ "size": [
+  1080,
+  1350
+ ],
+ "headroom": 4.0,
+ "quick": false,
+ "base": {
+  "zellige_white|stone_24": "layers/base_zellige_white_stone_24.webp",
+  "zellige_white|checker": "layers/base_zellige_white_checker.webp",
+  "zellige_white|marble_mosaic": "layers/base_zellige_white_marble_mosaic.webp",
+  "zellige_white|microcement": "layers/base_zellige_white_microcement.webp",
+  "zellige_white|same": "layers/base_zellige_white_same.webp",
+  "zellige_sage|stone_24": "layers/base_zellige_sage_stone_24.webp",
+  "zellige_sage|checker": "layers/base_zellige_sage_checker.webp",
+  "zellige_sage|marble_mosaic": "layers/base_zellige_sage_marble_mosaic.webp",
+  "zellige_sage|microcement": "layers/base_zellige_sage_microcement.webp",
+  "zellige_sage|same": "layers/base_zellige_sage_same.webp",
+  "zellige_terracotta|stone_24": "layers/base_zellige_terracotta_stone_24.webp",
+  "zellige_terracotta|checker": "layers/base_zellige_terracotta_checker.webp",
+  "zellige_terracotta|marble_mosaic": "layers/base_zellige_terracotta_marble_mosaic.webp",
+  "zellige_terracotta|microcement": "layers/base_zellige_terracotta_microcement.webp",
+  "zellige_terracotta|same": "layers/base_zellige_terracotta_same.webp",
+  "calacatta|stone_24": "layers/base_calacatta_stone_24.webp",
+  "calacatta|checker": "layers/base_calacatta_checker.webp",
+  "calacatta|marble_mosaic": "layers/base_calacatta_marble_mosaic.webp",
+  "calacatta|microcement": "layers/base_calacatta_microcement.webp",
+  "calacatta|same": "layers/base_calacatta_same.webp",
+  "onyx|stone_24": "layers/base_onyx_stone_24.webp",
+  "onyx|checker": "layers/base_onyx_checker.webp",
+  "onyx|marble_mosaic": "layers/base_onyx_marble_mosaic.webp",
+  "onyx|microcement": "layers/base_onyx_microcement.webp",
+  "onyx|same": "layers/base_onyx_same.webp",
+  "microcement|stone_24": "layers/base_microcement_stone_24.webp",
+  "microcement|checker": "layers/base_microcement_checker.webp",
+  "microcement|marble_mosaic": "layers/base_microcement_marble_mosaic.webp",
+  "microcement|microcement": "layers/base_microcement_microcement.webp",
+  "microcement|same": "layers/base_microcement_same.webp",
+  "subway_white|stone_24": "layers/base_subway_white_stone_24.webp",
+  "subway_white|checker": "layers/base_subway_white_checker.webp",
+  "subway_white|marble_mosaic": "layers/base_subway_white_marble_mosaic.webp",
+  "subway_white|microcement": "layers/base_subway_white_microcement.webp",
+  "subway_white|same": "layers/base_subway_white_same.webp",
+  "green_stack|stone_24": "layers/base_green_stack_stone_24.webp",
+  "green_stack|checker": "layers/base_green_stack_checker.webp",
+  "green_stack|marble_mosaic": "layers/base_green_stack_marble_mosaic.webp",
+  "green_stack|microcement": "layers/base_green_stack_microcement.webp",
+  "green_stack|same": "layers/base_green_stack_same.webp"
+ },
+ "glass": {
+  "clear": {
+   "t": "layers/glass_clear_t.webp",
+   "r": "layers/glass_clear_r.webp",
+   "m": "layers/glass_clear_m.webp",
+   "blur": "none"
+  },
+  "low_iron": {
+   "t": "layers/glass_low_iron_t.webp",
+   "r": "layers/glass_low_iron_r.webp",
+   "m": "layers/glass_low_iron_m.webp",
+   "blur": "none"
+  },
+  "etched": {
+   "t": "layers/glass_etched_t.webp",
+   "r": "layers/glass_etched_r.webp",
+   "m": "layers/glass_etched_m.webp",
+   "blur": "etch"
+  },
+  "fluted": {
+   "t": "layers/glass_fluted_t.webp",
+   "r": "layers/glass_fluted_r.webp",
+   "m": "layers/glass_fluted_m.webp",
+   "blur": "flute"
+  },
+  "reeded": {
+   "t": "layers/glass_reeded_t.webp",
+   "r": "layers/glass_reeded_r.webp",
+   "m": "layers/glass_reeded_m.webp",
+   "blur": "reed"
+  },
+  "rain": {
+   "t": "layers/glass_rain_t.webp",
+   "r": "layers/glass_rain_r.webp",
+   "m": "layers/glass_rain_m.webp",
+   "blur": "rain"
+  },
+  "grey": {
+   "t": "layers/glass_grey_t.webp",
+   "r": "layers/glass_grey_r.webp",
+   "m": "layers/glass_grey_m.webp",
+   "blur": "none"
+  },
+  "bronze": {
+   "t": "layers/glass_bronze_t.webp",
+   "r": "layers/glass_bronze_r.webp",
+   "m": "layers/glass_bronze_m.webp",
+   "blur": "none"
+  },
+  "band": {
+   "t": "layers/glass_band_t.webp",
+   "r": "layers/glass_band_r.webp",
+   "m": "layers/glass_band_m.webp",
+   "blur": "etch"
+  },
+  "gradient": {
+   "t": "layers/glass_gradient_t.webp",
+   "r": "layers/glass_gradient_r.webp",
+   "m": "layers/glass_gradient_m.webp",
+   "blur": "etch"
+  }
+ },
+ "parts": {
+  "hinges|geneva|CH": {
+   "full": {
+    "src": "layers/part_hinges_geneva_CH_full.webp",
+    "rect": [
+     858,
+     235,
+     61,
+     888
+    ]
+   },
+   "front": {
+    "src": "layers/part_hinges_geneva_CH_front.webp",
+    "rect": [
+     858,
+     235,
+     61,
+     888
+    ]
+   }
+  },
+  "clamps|geneva|CH": {
+   "full": {
+    "src": "layers/part_clamps_geneva_CH_full.webp",
+    "rect": [
+     127,
+     320,
+     369,
+     875
+    ]
+   },
+   "front": {
+    "src": "layers/part_clamps_geneva_CH_front.webp",
+    "rect": [
+     127,
+     320,
+     369,
+     875
+    ]
+   }
+  },
+  "hinges|geneva|BSC": {
+   "full": {
+    "src": "layers/part_hinges_geneva_BSC_full.webp",
+    "rect": [
+     858,
+     235,
+     61,
+     888
+    ]
+   },
+   "front": {
+    "src": "layers/part_hinges_geneva_BSC_front.webp",
+    "rect": [
+     858,
+     235,
+     61,
+     888
+    ]
+   }
+  },
+  "clamps|geneva|BSC": {
+   "full": {
+    "src": "layers/part_clamps_geneva_BSC_full.webp",
+    "rect": [
+     127,
+     320,
+     369,
+     875
+    ]
+   },
+   "front": {
+    "src": "layers/part_clamps_geneva_BSC_front.webp",
+    "rect": [
+     127,
+     320,
+     369,
+     875
+    ]
+   }
+  },
+  "hinges|geneva|PN": {
+   "full": {
+    "src": "layers/part_hinges_geneva_PN_full.webp",
+    "rect": [
+     858,
+     235,
+     61,
+     888
+    ]
+   },
+   "front": {
+    "src": "layers/part_hinges_geneva_PN_front.webp",
+    "rect": [
+     858,
+     235,
+     61,
+     888
+    ]
+   }
+  },
+  "clamps|geneva|PN": {
+   "full": {
+    "src": "layers/part_clamps_geneva_PN_full.webp",
+    "rect": [
+     127,
+     320,
+     369,
+     875
+    ]
+   },
+   "front": {
+    "src": "layers/part_clamps_geneva_PN_front.webp",
+    "rect": [
+     127,
+     320,
+     369,
+     875
+    ]
+   }
+  },
+  "hinges|geneva|BN": {
+   "full": {
+    "src": "layers/part_hinges_geneva_BN_full.webp",
+    "rect": [
+     858,
+     235,
+     61,
+     888
+    ]
+   },
+   "front": {
+    "src": "layers/part_hinges_geneva_BN_front.webp",
+    "rect": [
+     858,
+     235,
+     61,
+     888
+    ]
+   }
+  },
+  "clamps|geneva|BN": {
+   "full": {
+    "src": "layers/part_clamps_geneva_BN_full.webp",
+    "rect": [
+     127,
+     320,
+     369,
+     875
+    ]
+   },
+   "front": {
+    "src": "layers/part_clamps_geneva_BN_front.webp",
+    "rect": [
+     127,
+     320,
+     369,
+     875
+    ]
+   }
+  },
+  "hinges|geneva|MBL": {
+   "full": {
+    "src": "layers/part_hinges_geneva_MBL_full.webp",
+    "rect": [
+     858,
+     235,
+     61,
+     888
+    ]
+   },
+   "front": {
+    "src": "layers/part_hinges_geneva_MBL_front.webp",
+    "rect": [
+     858,
+     235,
+     61,
+     888
+    ]
+   }
+  },
+  "clamps|geneva|MBL": {
+   "full": {
+    "src": "layers/part_clamps_geneva_MBL_full.webp",
+    "rect": [
+     127,
+     320,
+     369,
+     875
+    ]
+   },
+   "front": {
+    "src": "layers/part_clamps_geneva_MBL_front.webp",
+    "rect": [
+     127,
+     320,
+     369,
+     875
+    ]
+   }
+  },
+  "hinges|geneva|SB": {
+   "full": {
+    "src": "layers/part_hinges_geneva_SB_full.webp",
+    "rect": [
+     858,
+     235,
+     61,
+     888
+    ]
+   },
+   "front": {
+    "src": "layers/part_hinges_geneva_SB_front.webp",
+    "rect": [
+     858,
+     235,
+     61,
+     888
+    ]
+   }
+  },
+  "clamps|geneva|SB": {
+   "full": {
+    "src": "layers/part_clamps_geneva_SB_full.webp",
+    "rect": [
+     127,
+     320,
+     369,
+     875
+    ]
+   },
+   "front": {
+    "src": "layers/part_clamps_geneva_SB_front.webp",
+    "rect": [
+     127,
+     320,
+     369,
+     875
+    ]
+   }
+  },
+  "hinges|geneva|BR": {
+   "full": {
+    "src": "layers/part_hinges_geneva_BR_full.webp",
+    "rect": [
+     858,
+     235,
+     61,
+     888
+    ]
+   },
+   "front": {
+    "src": "layers/part_hinges_geneva_BR_front.webp",
+    "rect": [
+     858,
+     235,
+     61,
+     888
+    ]
+   }
+  },
+  "clamps|geneva|BR": {
+   "full": {
+    "src": "layers/part_clamps_geneva_BR_full.webp",
+    "rect": [
+     127,
+     320,
+     369,
+     875
+    ]
+   },
+   "front": {
+    "src": "layers/part_clamps_geneva_BR_front.webp",
+    "rect": [
+     127,
+     320,
+     369,
+     875
+    ]
+   }
+  },
+  "hinges|geneva|BBRZ": {
+   "full": {
+    "src": "layers/part_hinges_geneva_BBRZ_full.webp",
+    "rect": [
+     858,
+     235,
+     61,
+     888
+    ]
+   },
+   "front": {
+    "src": "layers/part_hinges_geneva_BBRZ_front.webp",
+    "rect": [
+     858,
+     235,
+     61,
+     888
+    ]
+   }
+  },
+  "clamps|geneva|BBRZ": {
+   "full": {
+    "src": "layers/part_clamps_geneva_BBRZ_full.webp",
+    "rect": [
+     127,
+     320,
+     369,
+     875
+    ]
+   },
+   "front": {
+    "src": "layers/part_clamps_geneva_BBRZ_front.webp",
+    "rect": [
+     127,
+     320,
+     369,
+     875
+    ]
+   }
+  },
+  "hinges|geneva|ORB": {
+   "full": {
+    "src": "layers/part_hinges_geneva_ORB_full.webp",
+    "rect": [
+     858,
+     235,
+     61,
+     888
+    ]
+   },
+   "front": {
+    "src": "layers/part_hinges_geneva_ORB_front.webp",
+    "rect": [
+     858,
+     235,
+     61,
+     888
+    ]
+   }
+  },
+  "clamps|geneva|ORB": {
+   "full": {
+    "src": "layers/part_clamps_geneva_ORB_full.webp",
+    "rect": [
+     127,
+     320,
+     369,
+     875
+    ]
+   },
+   "front": {
+    "src": "layers/part_clamps_geneva_ORB_front.webp",
+    "rect": [
+     127,
+     320,
+     369,
+     875
+    ]
+   }
+  },
+  "hinges|geneva|BGM": {
+   "full": {
+    "src": "layers/part_hinges_geneva_BGM_full.webp",
+    "rect": [
+     858,
+     235,
+     61,
+     888
+    ]
+   },
+   "front": {
+    "src": "layers/part_hinges_geneva_BGM_front.webp",
+    "rect": [
+     858,
+     235,
+     61,
+     888
+    ]
+   }
+  },
+  "clamps|geneva|BGM": {
+   "full": {
+    "src": "layers/part_clamps_geneva_BGM_full.webp",
+    "rect": [
+     127,
+     320,
+     369,
+     875
+    ]
+   },
+   "front": {
+    "src": "layers/part_clamps_geneva_BGM_front.webp",
+    "rect": [
+     127,
+     320,
+     369,
+     875
+    ]
+   }
+  },
+  "hinges|geneva|MBC": {
+   "full": {
+    "src": "layers/part_hinges_geneva_MBC_full.webp",
+    "rect": [
+     858,
+     235,
+     61,
+     888
+    ]
+   },
+   "front": {
+    "src": "layers/part_hinges_geneva_MBC_front.webp",
+    "rect": [
+     858,
+     235,
+     61,
+     888
+    ]
+   }
+  },
+  "clamps|geneva|MBC": {
+   "full": {
+    "src": "layers/part_clamps_geneva_MBC_full.webp",
+    "rect": [
+     127,
+     320,
+     369,
+     875
+    ]
+   },
+   "front": {
+    "src": "layers/part_clamps_geneva_MBC_front.webp",
+    "rect": [
+     127,
+     320,
+     369,
+     875
+    ]
+   }
+  },
+  "hinges|pinnacle|CH": {
+   "full": {
+    "src": "layers/part_hinges_pinnacle_CH_full.webp",
+    "rect": [
+     857,
+     234,
+     62,
+     890
+    ]
+   },
+   "front": {
+    "src": "layers/part_hinges_pinnacle_CH_front.webp",
+    "rect": [
+     857,
+     234,
+     62,
+     890
+    ]
+   }
+  },
+  "clamps|pinnacle|CH": {
+   "full": {
+    "src": "layers/part_clamps_pinnacle_CH_full.webp",
+    "rect": [
+     127,
+     320,
+     369,
+     875
+    ]
+   },
+   "front": {
+    "src": "layers/part_clamps_pinnacle_CH_front.webp",
+    "rect": [
+     127,
+     320,
+     369,
+     875
+    ]
+   }
+  },
+  "hinges|pinnacle|BSC": {
+   "full": {
+    "src": "layers/part_hinges_pinnacle_BSC_full.webp",
+    "rect": [
+     857,
+     234,
+     62,
+     890
+    ]
+   },
+   "front": {
+    "src": "layers/part_hinges_pinnacle_BSC_front.webp",
+    "rect": [
+     857,
+     234,
+     62,
+     890
+    ]
+   }
+  },
+  "clamps|pinnacle|BSC": {
+   "full": {
+    "src": "layers/part_clamps_pinnacle_BSC_full.webp",
+    "rect": [
+     127,
+     320,
+     369,
+     875
+    ]
+   },
+   "front": {
+    "src": "layers/part_clamps_pinnacle_BSC_front.webp",
+    "rect": [
+     127,
+     320,
+     369,
+     875
+    ]
+   }
+  },
+  "hinges|pinnacle|PN": {
+   "full": {
+    "src": "layers/part_hinges_pinnacle_PN_full.webp",
+    "rect": [
+     857,
+     234,
+     62,
+     890
+    ]
+   },
+   "front": {
+    "src": "layers/part_hinges_pinnacle_PN_front.webp",
+    "rect": [
+     857,
+     234,
+     62,
+     890
+    ]
+   }
+  },
+  "clamps|pinnacle|PN": {
+   "full": {
+    "src": "layers/part_clamps_pinnacle_PN_full.webp",
+    "rect": [
+     127,
+     320,
+     369,
+     875
+    ]
+   },
+   "front": {
+    "src": "layers/part_clamps_pinnacle_PN_front.webp",
+    "rect": [
+     127,
+     320,
+     369,
+     875
+    ]
+   }
+  },
+  "hinges|pinnacle|BN": {
+   "full": {
+    "src": "layers/part_hinges_pinnacle_BN_full.webp",
+    "rect": [
+     857,
+     234,
+     62,
+     890
+    ]
+   },
+   "front": {
+    "src": "layers/part_hinges_pinnacle_BN_front.webp",
+    "rect": [
+     857,
+     234,
+     62,
+     890
+    ]
+   }
+  },
+  "clamps|pinnacle|BN": {
+   "full": {
+    "src": "layers/part_clamps_pinnacle_BN_full.webp",
+    "rect": [
+     127,
+     320,
+     369,
+     875
+    ]
+   },
+   "front": {
+    "src": "layers/part_clamps_pinnacle_BN_front.webp",
+    "rect": [
+     127,
+     320,
+     369,
+     875
+    ]
+   }
+  },
+  "hinges|pinnacle|MBL": {
+   "full": {
+    "src": "layers/part_hinges_pinnacle_MBL_full.webp",
+    "rect": [
+     857,
+     234,
+     62,
+     890
+    ]
+   },
+   "front": {
+    "src": "layers/part_hinges_pinnacle_MBL_front.webp",
+    "rect": [
+     857,
+     234,
+     62,
+     890
+    ]
+   }
+  },
+  "clamps|pinnacle|MBL": {
+   "full": {
+    "src": "layers/part_clamps_pinnacle_MBL_full.webp",
+    "rect": [
+     127,
+     320,
+     369,
+     875
+    ]
+   },
+   "front": {
+    "src": "layers/part_clamps_pinnacle_MBL_front.webp",
+    "rect": [
+     127,
+     320,
+     369,
+     875
+    ]
+   }
+  },
+  "hinges|pinnacle|SB": {
+   "full": {
+    "src": "layers/part_hinges_pinnacle_SB_full.webp",
+    "rect": [
+     857,
+     234,
+     62,
+     890
+    ]
+   },
+   "front": {
+    "src": "layers/part_hinges_pinnacle_SB_front.webp",
+    "rect": [
+     857,
+     234,
+     62,
+     890
+    ]
+   }
+  },
+  "clamps|pinnacle|SB": {
+   "full": {
+    "src": "layers/part_clamps_pinnacle_SB_full.webp",
+    "rect": [
+     127,
+     320,
+     369,
+     875
+    ]
+   },
+   "front": {
+    "src": "layers/part_clamps_pinnacle_SB_front.webp",
+    "rect": [
+     127,
+     320,
+     369,
+     875
+    ]
+   }
+  },
+  "hinges|pinnacle|BR": {
+   "full": {
+    "src": "layers/part_hinges_pinnacle_BR_full.webp",
+    "rect": [
+     857,
+     234,
+     62,
+     890
+    ]
+   },
+   "front": {
+    "src": "layers/part_hinges_pinnacle_BR_front.webp",
+    "rect": [
+     857,
+     234,
+     62,
+     890
+    ]
+   }
+  },
+  "clamps|pinnacle|BR": {
+   "full": {
+    "src": "layers/part_clamps_pinnacle_BR_full.webp",
+    "rect": [
+     127,
+     320,
+     369,
+     875
+    ]
+   },
+   "front": {
+    "src": "layers/part_clamps_pinnacle_BR_front.webp",
+    "rect": [
+     127,
+     320,
+     369,
+     875
+    ]
+   }
+  },
+  "hinges|pinnacle|BBRZ": {
+   "full": {
+    "src": "layers/part_hinges_pinnacle_BBRZ_full.webp",
+    "rect": [
+     857,
+     234,
+     62,
+     890
+    ]
+   },
+   "front": {
+    "src": "layers/part_hinges_pinnacle_BBRZ_front.webp",
+    "rect": [
+     857,
+     234,
+     62,
+     890
+    ]
+   }
+  },
+  "clamps|pinnacle|BBRZ": {
+   "full": {
+    "src": "layers/part_clamps_pinnacle_BBRZ_full.webp",
+    "rect": [
+     127,
+     320,
+     369,
+     875
+    ]
+   },
+   "front": {
+    "src": "layers/part_clamps_pinnacle_BBRZ_front.webp",
+    "rect": [
+     127,
+     320,
+     369,
+     875
+    ]
+   }
+  },
+  "hinges|pinnacle|ORB": {
+   "full": {
+    "src": "layers/part_hinges_pinnacle_ORB_full.webp",
+    "rect": [
+     857,
+     234,
+     62,
+     890
+    ]
+   },
+   "front": {
+    "src": "layers/part_hinges_pinnacle_ORB_front.webp",
+    "rect": [
+     857,
+     234,
+     62,
+     890
+    ]
+   }
+  },
+  "clamps|pinnacle|ORB": {
+   "full": {
+    "src": "layers/part_clamps_pinnacle_ORB_full.webp",
+    "rect": [
+     127,
+     320,
+     369,
+     875
+    ]
+   },
+   "front": {
+    "src": "layers/part_clamps_pinnacle_ORB_front.webp",
+    "rect": [
+     127,
+     320,
+     369,
+     875
+    ]
+   }
+  },
+  "hinges|pinnacle|BGM": {
+   "full": {
+    "src": "layers/part_hinges_pinnacle_BGM_full.webp",
+    "rect": [
+     857,
+     234,
+     62,
+     890
+    ]
+   },
+   "front": {
+    "src": "layers/part_hinges_pinnacle_BGM_front.webp",
+    "rect": [
+     857,
+     234,
+     62,
+     890
+    ]
+   }
+  },
+  "clamps|pinnacle|BGM": {
+   "full": {
+    "src": "layers/part_clamps_pinnacle_BGM_full.webp",
+    "rect": [
+     127,
+     320,
+     369,
+     875
+    ]
+   },
+   "front": {
+    "src": "layers/part_clamps_pinnacle_BGM_front.webp",
+    "rect": [
+     127,
+     320,
+     369,
+     875
+    ]
+   }
+  },
+  "hinges|pinnacle|MBC": {
+   "full": {
+    "src": "layers/part_hinges_pinnacle_MBC_full.webp",
+    "rect": [
+     857,
+     234,
+     62,
+     890
+    ]
+   },
+   "front": {
+    "src": "layers/part_hinges_pinnacle_MBC_front.webp",
+    "rect": [
+     857,
+     234,
+     62,
+     890
+    ]
+   }
+  },
+  "clamps|pinnacle|MBC": {
+   "full": {
+    "src": "layers/part_clamps_pinnacle_MBC_full.webp",
+    "rect": [
+     127,
+     320,
+     369,
+     875
+    ]
+   },
+   "front": {
+    "src": "layers/part_clamps_pinnacle_MBC_front.webp",
+    "rect": [
+     127,
+     320,
+     369,
+     875
+    ]
+   }
+  },
+  "hinges|cologne|CH": {
+   "full": {
+    "src": "layers/part_hinges_cologne_CH_full.webp",
+    "rect": [
+     855,
+     232,
+     65,
+     895
+    ]
+   },
+   "front": {
+    "src": "layers/part_hinges_cologne_CH_front.webp",
+    "rect": [
+     855,
+     232,
+     65,
+     895
+    ]
+   }
+  },
+  "clamps|cologne|CH": {
+   "full": {
+    "src": "layers/part_clamps_cologne_CH_full.webp",
+    "rect": [
+     127,
+     320,
+     369,
+     875
+    ]
+   },
+   "front": {
+    "src": "layers/part_clamps_cologne_CH_front.webp",
+    "rect": [
+     127,
+     320,
+     369,
+     875
+    ]
+   }
+  },
+  "hinges|cologne|BSC": {
+   "full": {
+    "src": "layers/part_hinges_cologne_BSC_full.webp",
+    "rect": [
+     855,
+     232,
+     65,
+     895
+    ]
+   },
+   "front": {
+    "src": "layers/part_hinges_cologne_BSC_front.webp",
+    "rect": [
+     855,
+     232,
+     65,
+     895
+    ]
+   }
+  },
+  "clamps|cologne|BSC": {
+   "full": {
+    "src": "layers/part_clamps_cologne_BSC_full.webp",
+    "rect": [
+     127,
+     320,
+     369,
+     875
+    ]
+   },
+   "front": {
+    "src": "layers/part_clamps_cologne_BSC_front.webp",
+    "rect": [
+     127,
+     320,
+     369,
+     875
+    ]
+   }
+  },
+  "hinges|cologne|PN": {
+   "full": {
+    "src": "layers/part_hinges_cologne_PN_full.webp",
+    "rect": [
+     855,
+     232,
+     65,
+     895
+    ]
+   },
+   "front": {
+    "src": "layers/part_hinges_cologne_PN_front.webp",
+    "rect": [
+     855,
+     232,
+     65,
+     895
+    ]
+   }
+  },
+  "clamps|cologne|PN": {
+   "full": {
+    "src": "layers/part_clamps_cologne_PN_full.webp",
+    "rect": [
+     127,
+     320,
+     369,
+     875
+    ]
+   },
+   "front": {
+    "src": "layers/part_clamps_cologne_PN_front.webp",
+    "rect": [
+     127,
+     320,
+     369,
+     875
+    ]
+   }
+  },
+  "hinges|cologne|BN": {
+   "full": {
+    "src": "layers/part_hinges_cologne_BN_full.webp",
+    "rect": [
+     855,
+     232,
+     65,
+     895
+    ]
+   },
+   "front": {
+    "src": "layers/part_hinges_cologne_BN_front.webp",
+    "rect": [
+     855,
+     232,
+     65,
+     895
+    ]
+   }
+  },
+  "clamps|cologne|BN": {
+   "full": {
+    "src": "layers/part_clamps_cologne_BN_full.webp",
+    "rect": [
+     127,
+     320,
+     369,
+     875
+    ]
+   },
+   "front": {
+    "src": "layers/part_clamps_cologne_BN_front.webp",
+    "rect": [
+     127,
+     320,
+     369,
+     875
+    ]
+   }
+  },
+  "hinges|cologne|MBL": {
+   "full": {
+    "src": "layers/part_hinges_cologne_MBL_full.webp",
+    "rect": [
+     855,
+     232,
+     65,
+     895
+    ]
+   },
+   "front": {
+    "src": "layers/part_hinges_cologne_MBL_front.webp",
+    "rect": [
+     855,
+     232,
+     65,
+     895
+    ]
+   }
+  },
+  "clamps|cologne|MBL": {
+   "full": {
+    "src": "layers/part_clamps_cologne_MBL_full.webp",
+    "rect": [
+     127,
+     320,
+     369,
+     875
+    ]
+   },
+   "front": {
+    "src": "layers/part_clamps_cologne_MBL_front.webp",
+    "rect": [
+     127,
+     320,
+     369,
+     875
+    ]
+   }
+  },
+  "hinges|cologne|SB": {
+   "full": {
+    "src": "layers/part_hinges_cologne_SB_full.webp",
+    "rect": [
+     855,
+     232,
+     65,
+     895
+    ]
+   },
+   "front": {
+    "src": "layers/part_hinges_cologne_SB_front.webp",
+    "rect": [
+     855,
+     232,
+     65,
+     895
+    ]
+   }
+  },
+  "clamps|cologne|SB": {
+   "full": {
+    "src": "layers/part_clamps_cologne_SB_full.webp",
+    "rect": [
+     127,
+     320,
+     369,
+     875
+    ]
+   },
+   "front": {
+    "src": "layers/part_clamps_cologne_SB_front.webp",
+    "rect": [
+     127,
+     320,
+     369,
+     875
+    ]
+   }
+  },
+  "hinges|cologne|BR": {
+   "full": {
+    "src": "layers/part_hinges_cologne_BR_full.webp",
+    "rect": [
+     855,
+     232,
+     65,
+     895
+    ]
+   },
+   "front": {
+    "src": "layers/part_hinges_cologne_BR_front.webp",
+    "rect": [
+     855,
+     232,
+     65,
+     895
+    ]
+   }
+  },
+  "clamps|cologne|BR": {
+   "full": {
+    "src": "layers/part_clamps_cologne_BR_full.webp",
+    "rect": [
+     127,
+     320,
+     369,
+     875
+    ]
+   },
+   "front": {
+    "src": "layers/part_clamps_cologne_BR_front.webp",
+    "rect": [
+     127,
+     320,
+     369,
+     875
+    ]
+   }
+  },
+  "hinges|cologne|BBRZ": {
+   "full": {
+    "src": "layers/part_hinges_cologne_BBRZ_full.webp",
+    "rect": [
+     855,
+     232,
+     65,
+     895
+    ]
+   },
+   "front": {
+    "src": "layers/part_hinges_cologne_BBRZ_front.webp",
+    "rect": [
+     855,
+     232,
+     65,
+     895
+    ]
+   }
+  },
+  "clamps|cologne|BBRZ": {
+   "full": {
+    "src": "layers/part_clamps_cologne_BBRZ_full.webp",
+    "rect": [
+     127,
+     320,
+     369,
+     875
+    ]
+   },
+   "front": {
+    "src": "layers/part_clamps_cologne_BBRZ_front.webp",
+    "rect": [
+     127,
+     320,
+     369,
+     875
+    ]
+   }
+  },
+  "hinges|cologne|ORB": {
+   "full": {
+    "src": "layers/part_hinges_cologne_ORB_full.webp",
+    "rect": [
+     855,
+     232,
+     65,
+     895
+    ]
+   },
+   "front": {
+    "src": "layers/part_hinges_cologne_ORB_front.webp",
+    "rect": [
+     855,
+     232,
+     65,
+     895
+    ]
+   }
+  },
+  "clamps|cologne|ORB": {
+   "full": {
+    "src": "layers/part_clamps_cologne_ORB_full.webp",
+    "rect": [
+     127,
+     320,
+     369,
+     875
+    ]
+   },
+   "front": {
+    "src": "layers/part_clamps_cologne_ORB_front.webp",
+    "rect": [
+     127,
+     320,
+     369,
+     875
+    ]
+   }
+  },
+  "hinges|cologne|BGM": {
+   "full": {
+    "src": "layers/part_hinges_cologne_BGM_full.webp",
+    "rect": [
+     855,
+     232,
+     65,
+     895
+    ]
+   },
+   "front": {
+    "src": "layers/part_hinges_cologne_BGM_front.webp",
+    "rect": [
+     855,
+     232,
+     65,
+     895
+    ]
+   }
+  },
+  "clamps|cologne|BGM": {
+   "full": {
+    "src": "layers/part_clamps_cologne_BGM_full.webp",
+    "rect": [
+     127,
+     320,
+     369,
+     875
+    ]
+   },
+   "front": {
+    "src": "layers/part_clamps_cologne_BGM_front.webp",
+    "rect": [
+     127,
+     320,
+     369,
+     875
+    ]
+   }
+  },
+  "hinges|cologne|MBC": {
+   "full": {
+    "src": "layers/part_hinges_cologne_MBC_full.webp",
+    "rect": [
+     855,
+     232,
+     65,
+     895
+    ]
+   },
+   "front": {
+    "src": "layers/part_hinges_cologne_MBC_front.webp",
+    "rect": [
+     855,
+     232,
+     65,
+     895
+    ]
+   }
+  },
+  "clamps|cologne|MBC": {
+   "full": {
+    "src": "layers/part_clamps_cologne_MBC_full.webp",
+    "rect": [
+     127,
+     320,
+     369,
+     875
+    ]
+   },
+   "front": {
+    "src": "layers/part_clamps_cologne_MBC_front.webp",
+    "rect": [
+     127,
+     320,
+     369,
+     875
+    ]
+   }
+  },
+  "hinges|melbourne|CH": {
+   "full": {
+    "src": "layers/part_hinges_melbourne_CH_full.webp",
+    "rect": [
+     861,
+     237,
+     58,
+     884
+    ]
+   },
+   "front": {
+    "src": "layers/part_hinges_melbourne_CH_front.webp",
+    "rect": [
+     861,
+     237,
+     58,
+     884
+    ]
+   }
+  },
+  "clamps|melbourne|CH": {
+   "full": {
+    "src": "layers/part_clamps_melbourne_CH_full.webp",
+    "rect": [
+     127,
+     320,
+     369,
+     875
+    ]
+   },
+   "front": {
+    "src": "layers/part_clamps_melbourne_CH_front.webp",
+    "rect": [
+     127,
+     320,
+     369,
+     875
+    ]
+   }
+  },
+  "hinges|melbourne|BSC": {
+   "full": {
+    "src": "layers/part_hinges_melbourne_BSC_full.webp",
+    "rect": [
+     861,
+     237,
+     58,
+     884
+    ]
+   },
+   "front": {
+    "src": "layers/part_hinges_melbourne_BSC_front.webp",
+    "rect": [
+     861,
+     237,
+     58,
+     884
+    ]
+   }
+  },
+  "clamps|melbourne|BSC": {
+   "full": {
+    "src": "layers/part_clamps_melbourne_BSC_full.webp",
+    "rect": [
+     127,
+     320,
+     369,
+     875
+    ]
+   },
+   "front": {
+    "src": "layers/part_clamps_melbourne_BSC_front.webp",
+    "rect": [
+     127,
+     320,
+     369,
+     875
+    ]
+   }
+  },
+  "hinges|melbourne|PN": {
+   "full": {
+    "src": "layers/part_hinges_melbourne_PN_full.webp",
+    "rect": [
+     861,
+     237,
+     58,
+     884
+    ]
+   },
+   "front": {
+    "src": "layers/part_hinges_melbourne_PN_front.webp",
+    "rect": [
+     861,
+     237,
+     58,
+     884
+    ]
+   }
+  },
+  "clamps|melbourne|PN": {
+   "full": {
+    "src": "layers/part_clamps_melbourne_PN_full.webp",
+    "rect": [
+     127,
+     320,
+     369,
+     875
+    ]
+   },
+   "front": {
+    "src": "layers/part_clamps_melbourne_PN_front.webp",
+    "rect": [
+     127,
+     320,
+     369,
+     875
+    ]
+   }
+  },
+  "hinges|melbourne|BN": {
+   "full": {
+    "src": "layers/part_hinges_melbourne_BN_full.webp",
+    "rect": [
+     861,
+     237,
+     58,
+     884
+    ]
+   },
+   "front": {
+    "src": "layers/part_hinges_melbourne_BN_front.webp",
+    "rect": [
+     861,
+     237,
+     58,
+     884
+    ]
+   }
+  },
+  "clamps|melbourne|BN": {
+   "full": {
+    "src": "layers/part_clamps_melbourne_BN_full.webp",
+    "rect": [
+     127,
+     320,
+     369,
+     875
+    ]
+   },
+   "front": {
+    "src": "layers/part_clamps_melbourne_BN_front.webp",
+    "rect": [
+     127,
+     320,
+     369,
+     875
+    ]
+   }
+  },
+  "hinges|melbourne|MBL": {
+   "full": {
+    "src": "layers/part_hinges_melbourne_MBL_full.webp",
+    "rect": [
+     861,
+     237,
+     58,
+     884
+    ]
+   },
+   "front": {
+    "src": "layers/part_hinges_melbourne_MBL_front.webp",
+    "rect": [
+     861,
+     237,
+     58,
+     884
+    ]
+   }
+  },
+  "clamps|melbourne|MBL": {
+   "full": {
+    "src": "layers/part_clamps_melbourne_MBL_full.webp",
+    "rect": [
+     127,
+     320,
+     369,
+     875
+    ]
+   },
+   "front": {
+    "src": "layers/part_clamps_melbourne_MBL_front.webp",
+    "rect": [
+     127,
+     320,
+     369,
+     875
+    ]
+   }
+  },
+  "hinges|melbourne|SB": {
+   "full": {
+    "src": "layers/part_hinges_melbourne_SB_full.webp",
+    "rect": [
+     861,
+     237,
+     58,
+     884
+    ]
+   },
+   "front": {
+    "src": "layers/part_hinges_melbourne_SB_front.webp",
+    "rect": [
+     861,
+     237,
+     58,
+     884
+    ]
+   }
+  },
+  "clamps|melbourne|SB": {
+   "full": {
+    "src": "layers/part_clamps_melbourne_SB_full.webp",
+    "rect": [
+     127,
+     320,
+     369,
+     875
+    ]
+   },
+   "front": {
+    "src": "layers/part_clamps_melbourne_SB_front.webp",
+    "rect": [
+     127,
+     320,
+     369,
+     875
+    ]
+   }
+  },
+  "hinges|melbourne|BR": {
+   "full": {
+    "src": "layers/part_hinges_melbourne_BR_full.webp",
+    "rect": [
+     861,
+     237,
+     58,
+     884
+    ]
+   },
+   "front": {
+    "src": "layers/part_hinges_melbourne_BR_front.webp",
+    "rect": [
+     861,
+     237,
+     58,
+     884
+    ]
+   }
+  },
+  "clamps|melbourne|BR": {
+   "full": {
+    "src": "layers/part_clamps_melbourne_BR_full.webp",
+    "rect": [
+     127,
+     320,
+     369,
+     875
+    ]
+   },
+   "front": {
+    "src": "layers/part_clamps_melbourne_BR_front.webp",
+    "rect": [
+     127,
+     320,
+     369,
+     875
+    ]
+   }
+  },
+  "hinges|melbourne|BBRZ": {
+   "full": {
+    "src": "layers/part_hinges_melbourne_BBRZ_full.webp",
+    "rect": [
+     861,
+     237,
+     58,
+     884
+    ]
+   },
+   "front": {
+    "src": "layers/part_hinges_melbourne_BBRZ_front.webp",
+    "rect": [
+     861,
+     237,
+     58,
+     884
+    ]
+   }
+  },
+  "clamps|melbourne|BBRZ": {
+   "full": {
+    "src": "layers/part_clamps_melbourne_BBRZ_full.webp",
+    "rect": [
+     127,
+     320,
+     369,
+     875
+    ]
+   },
+   "front": {
+    "src": "layers/part_clamps_melbourne_BBRZ_front.webp",
+    "rect": [
+     127,
+     320,
+     369,
+     875
+    ]
+   }
+  },
+  "hinges|melbourne|ORB": {
+   "full": {
+    "src": "layers/part_hinges_melbourne_ORB_full.webp",
+    "rect": [
+     861,
+     237,
+     58,
+     884
+    ]
+   },
+   "front": {
+    "src": "layers/part_hinges_melbourne_ORB_front.webp",
+    "rect": [
+     861,
+     237,
+     58,
+     884
+    ]
+   }
+  },
+  "clamps|melbourne|ORB": {
+   "full": {
+    "src": "layers/part_clamps_melbourne_ORB_full.webp",
+    "rect": [
+     127,
+     320,
+     369,
+     875
+    ]
+   },
+   "front": {
+    "src": "layers/part_clamps_melbourne_ORB_front.webp",
+    "rect": [
+     127,
+     320,
+     369,
+     875
+    ]
+   }
+  },
+  "hinges|melbourne|BGM": {
+   "full": {
+    "src": "layers/part_hinges_melbourne_BGM_full.webp",
+    "rect": [
+     861,
+     237,
+     58,
+     884
+    ]
+   },
+   "front": {
+    "src": "layers/part_hinges_melbourne_BGM_front.webp",
+    "rect": [
+     861,
+     237,
+     58,
+     884
+    ]
+   }
+  },
+  "clamps|melbourne|BGM": {
+   "full": {
+    "src": "layers/part_clamps_melbourne_BGM_full.webp",
+    "rect": [
+     127,
+     320,
+     369,
+     875
+    ]
+   },
+   "front": {
+    "src": "layers/part_clamps_melbourne_BGM_front.webp",
+    "rect": [
+     127,
+     320,
+     369,
+     875
+    ]
+   }
+  },
+  "hinges|melbourne|MBC": {
+   "full": {
+    "src": "layers/part_hinges_melbourne_MBC_full.webp",
+    "rect": [
+     861,
+     237,
+     58,
+     884
+    ]
+   },
+   "front": {
+    "src": "layers/part_hinges_melbourne_MBC_front.webp",
+    "rect": [
+     861,
+     237,
+     58,
+     884
+    ]
+   }
+  },
+  "clamps|melbourne|MBC": {
+   "full": {
+    "src": "layers/part_clamps_melbourne_MBC_full.webp",
+    "rect": [
+     127,
+     320,
+     369,
+     875
+    ]
+   },
+   "front": {
+    "src": "layers/part_clamps_melbourne_MBC_front.webp",
+    "rect": [
+     127,
+     320,
+     369,
+     875
+    ]
+   }
+  },
+  "handle|lp8x8|CH": {
+   "full": {
+    "src": "layers/part_handle_lp8x8_CH_full.webp",
+    "rect": [
+     573,
+     607,
+     40,
+     181
+    ]
+   },
+   "front": {
+    "src": "layers/part_handle_lp8x8_CH_front.webp",
+    "rect": [
+     573,
+     607,
+     40,
+     181
+    ]
+   }
+  },
+  "handle|lp8x8|BSC": {
+   "full": {
+    "src": "layers/part_handle_lp8x8_BSC_full.webp",
+    "rect": [
+     573,
+     607,
+     40,
+     181
+    ]
+   },
+   "front": {
+    "src": "layers/part_handle_lp8x8_BSC_front.webp",
+    "rect": [
+     573,
+     607,
+     40,
+     181
+    ]
+   }
+  },
+  "handle|lp8x8|PN": {
+   "full": {
+    "src": "layers/part_handle_lp8x8_PN_full.webp",
+    "rect": [
+     573,
+     607,
+     40,
+     181
+    ]
+   },
+   "front": {
+    "src": "layers/part_handle_lp8x8_PN_front.webp",
+    "rect": [
+     573,
+     607,
+     40,
+     181
+    ]
+   }
+  },
+  "handle|lp8x8|BN": {
+   "full": {
+    "src": "layers/part_handle_lp8x8_BN_full.webp",
+    "rect": [
+     573,
+     607,
+     40,
+     181
+    ]
+   },
+   "front": {
+    "src": "layers/part_handle_lp8x8_BN_front.webp",
+    "rect": [
+     573,
+     607,
+     40,
+     181
+    ]
+   }
+  },
+  "handle|lp8x8|MBL": {
+   "full": {
+    "src": "layers/part_handle_lp8x8_MBL_full.webp",
+    "rect": [
+     573,
+     607,
+     40,
+     181
+    ]
+   },
+   "front": {
+    "src": "layers/part_handle_lp8x8_MBL_front.webp",
+    "rect": [
+     573,
+     607,
+     40,
+     181
+    ]
+   }
+  },
+  "handle|lp8x8|SB": {
+   "full": {
+    "src": "layers/part_handle_lp8x8_SB_full.webp",
+    "rect": [
+     573,
+     607,
+     40,
+     181
+    ]
+   },
+   "front": {
+    "src": "layers/part_handle_lp8x8_SB_front.webp",
+    "rect": [
+     573,
+     607,
+     40,
+     181
+    ]
+   }
+  },
+  "handle|lp8x8|BR": {
+   "full": {
+    "src": "layers/part_handle_lp8x8_BR_full.webp",
+    "rect": [
+     573,
+     607,
+     40,
+     181
+    ]
+   },
+   "front": {
+    "src": "layers/part_handle_lp8x8_BR_front.webp",
+    "rect": [
+     573,
+     607,
+     40,
+     181
+    ]
+   }
+  },
+  "handle|lp8x8|BBRZ": {
+   "full": {
+    "src": "layers/part_handle_lp8x8_BBRZ_full.webp",
+    "rect": [
+     573,
+     607,
+     40,
+     181
+    ]
+   },
+   "front": {
+    "src": "layers/part_handle_lp8x8_BBRZ_front.webp",
+    "rect": [
+     573,
+     607,
+     40,
+     181
+    ]
+   }
+  },
+  "handle|lp8x8|ORB": {
+   "full": {
+    "src": "layers/part_handle_lp8x8_ORB_full.webp",
+    "rect": [
+     573,
+     607,
+     40,
+     181
+    ]
+   },
+   "front": {
+    "src": "layers/part_handle_lp8x8_ORB_front.webp",
+    "rect": [
+     573,
+     607,
+     40,
+     181
+    ]
+   }
+  },
+  "handle|lp8x8|BGM": {
+   "full": {
+    "src": "layers/part_handle_lp8x8_BGM_full.webp",
+    "rect": [
+     573,
+     607,
+     40,
+     181
+    ]
+   },
+   "front": {
+    "src": "layers/part_handle_lp8x8_BGM_front.webp",
+    "rect": [
+     573,
+     607,
+     40,
+     181
+    ]
+   }
+  },
+  "handle|lp8x8|MBC": {
+   "full": {
+    "src": "layers/part_handle_lp8x8_MBC_full.webp",
+    "rect": [
+     573,
+     607,
+     40,
+     181
+    ]
+   },
+   "front": {
+    "src": "layers/part_handle_lp8x8_MBC_front.webp",
+    "rect": [
+     573,
+     607,
+     40,
+     181
+    ]
+   }
+  },
+  "handle|lp36|CH": {
+   "full": {
+    "src": "layers/part_handle_lp36_CH_full.webp",
+    "rect": [
+     571,
+     445,
+     44,
+     504
+    ]
+   },
+   "front": {
+    "src": "layers/part_handle_lp36_CH_front.webp",
+    "rect": [
+     571,
+     445,
+     44,
+     504
+    ]
+   }
+  },
+  "handle|lp36|BSC": {
+   "full": {
+    "src": "layers/part_handle_lp36_BSC_full.webp",
+    "rect": [
+     571,
+     445,
+     44,
+     504
+    ]
+   },
+   "front": {
+    "src": "layers/part_handle_lp36_BSC_front.webp",
+    "rect": [
+     571,
+     445,
+     44,
+     504
+    ]
+   }
+  },
+  "handle|lp36|PN": {
+   "full": {
+    "src": "layers/part_handle_lp36_PN_full.webp",
+    "rect": [
+     571,
+     445,
+     44,
+     504
+    ]
+   },
+   "front": {
+    "src": "layers/part_handle_lp36_PN_front.webp",
+    "rect": [
+     571,
+     445,
+     44,
+     504
+    ]
+   }
+  },
+  "handle|lp36|BN": {
+   "full": {
+    "src": "layers/part_handle_lp36_BN_full.webp",
+    "rect": [
+     571,
+     445,
+     44,
+     504
+    ]
+   },
+   "front": {
+    "src": "layers/part_handle_lp36_BN_front.webp",
+    "rect": [
+     571,
+     445,
+     44,
+     504
+    ]
+   }
+  },
+  "handle|lp36|MBL": {
+   "full": {
+    "src": "layers/part_handle_lp36_MBL_full.webp",
+    "rect": [
+     571,
+     445,
+     44,
+     504
+    ]
+   },
+   "front": {
+    "src": "layers/part_handle_lp36_MBL_front.webp",
+    "rect": [
+     571,
+     445,
+     44,
+     504
+    ]
+   }
+  },
+  "handle|lp36|SB": {
+   "full": {
+    "src": "layers/part_handle_lp36_SB_full.webp",
+    "rect": [
+     571,
+     445,
+     44,
+     504
+    ]
+   },
+   "front": {
+    "src": "layers/part_handle_lp36_SB_front.webp",
+    "rect": [
+     571,
+     445,
+     44,
+     504
+    ]
+   }
+  },
+  "handle|lp36|BR": {
+   "full": {
+    "src": "layers/part_handle_lp36_BR_full.webp",
+    "rect": [
+     571,
+     445,
+     44,
+     504
+    ]
+   },
+   "front": {
+    "src": "layers/part_handle_lp36_BR_front.webp",
+    "rect": [
+     571,
+     445,
+     44,
+     504
+    ]
+   }
+  },
+  "handle|lp36|BBRZ": {
+   "full": {
+    "src": "layers/part_handle_lp36_BBRZ_full.webp",
+    "rect": [
+     571,
+     445,
+     44,
+     504
+    ]
+   },
+   "front": {
+    "src": "layers/part_handle_lp36_BBRZ_front.webp",
+    "rect": [
+     571,
+     445,
+     44,
+     504
+    ]
+   }
+  },
+  "handle|lp36|ORB": {
+   "full": {
+    "src": "layers/part_handle_lp36_ORB_full.webp",
+    "rect": [
+     571,
+     445,
+     44,
+     504
+    ]
+   },
+   "front": {
+    "src": "layers/part_handle_lp36_ORB_front.webp",
+    "rect": [
+     571,
+     445,
+     44,
+     504
+    ]
+   }
+  },
+  "handle|lp36|BGM": {
+   "full": {
+    "src": "layers/part_handle_lp36_BGM_full.webp",
+    "rect": [
+     571,
+     445,
+     44,
+     504
+    ]
+   },
+   "front": {
+    "src": "layers/part_handle_lp36_BGM_front.webp",
+    "rect": [
+     571,
+     445,
+     44,
+     504
+    ]
+   }
+  },
+  "handle|lp36|MBC": {
+   "full": {
+    "src": "layers/part_handle_lp36_MBC_full.webp",
+    "rect": [
+     571,
+     445,
+     44,
+     504
+    ]
+   },
+   "front": {
+    "src": "layers/part_handle_lp36_MBC_front.webp",
+    "rect": [
+     571,
+     445,
+     44,
+     504
+    ]
+   }
+  },
+  "handle|square|CH": {
+   "full": {
+    "src": "layers/part_handle_square_CH_full.webp",
+    "rect": [
+     573,
+     607,
+     40,
+     181
+    ]
+   },
+   "front": {
+    "src": "layers/part_handle_square_CH_front.webp",
+    "rect": [
+     573,
+     607,
+     40,
+     181
+    ]
+   }
+  },
+  "handle|square|BSC": {
+   "full": {
+    "src": "layers/part_handle_square_BSC_full.webp",
+    "rect": [
+     573,
+     607,
+     40,
+     181
+    ]
+   },
+   "front": {
+    "src": "layers/part_handle_square_BSC_front.webp",
+    "rect": [
+     573,
+     607,
+     40,
+     181
+    ]
+   }
+  },
+  "handle|square|PN": {
+   "full": {
+    "src": "layers/part_handle_square_PN_full.webp",
+    "rect": [
+     573,
+     607,
+     40,
+     181
+    ]
+   },
+   "front": {
+    "src": "layers/part_handle_square_PN_front.webp",
+    "rect": [
+     573,
+     607,
+     40,
+     181
+    ]
+   }
+  },
+  "handle|square|BN": {
+   "full": {
+    "src": "layers/part_handle_square_BN_full.webp",
+    "rect": [
+     573,
+     607,
+     40,
+     181
+    ]
+   },
+   "front": {
+    "src": "layers/part_handle_square_BN_front.webp",
+    "rect": [
+     573,
+     607,
+     40,
+     181
+    ]
+   }
+  },
+  "handle|square|MBL": {
+   "full": {
+    "src": "layers/part_handle_square_MBL_full.webp",
+    "rect": [
+     573,
+     607,
+     40,
+     181
+    ]
+   },
+   "front": {
+    "src": "layers/part_handle_square_MBL_front.webp",
+    "rect": [
+     573,
+     607,
+     40,
+     181
+    ]
+   }
+  },
+  "handle|square|SB": {
+   "full": {
+    "src": "layers/part_handle_square_SB_full.webp",
+    "rect": [
+     573,
+     607,
+     40,
+     181
+    ]
+   },
+   "front": {
+    "src": "layers/part_handle_square_SB_front.webp",
+    "rect": [
+     573,
+     607,
+     40,
+     181
+    ]
+   }
+  },
+  "handle|square|BR": {
+   "full": {
+    "src": "layers/part_handle_square_BR_full.webp",
+    "rect": [
+     573,
+     607,
+     40,
+     181
+    ]
+   },
+   "front": {
+    "src": "layers/part_handle_square_BR_front.webp",
+    "rect": [
+     573,
+     607,
+     40,
+     181
+    ]
+   }
+  },
+  "handle|square|BBRZ": {
+   "full": {
+    "src": "layers/part_handle_square_BBRZ_full.webp",
+    "rect": [
+     573,
+     607,
+     40,
+     181
+    ]
+   },
+   "front": {
+    "src": "layers/part_handle_square_BBRZ_front.webp",
+    "rect": [
+     573,
+     607,
+     40,
+     181
+    ]
+   }
+  },
+  "handle|square|ORB": {
+   "full": {
+    "src": "layers/part_handle_square_ORB_full.webp",
+    "rect": [
+     573,
+     607,
+     40,
+     181
+    ]
+   },
+   "front": {
+    "src": "layers/part_handle_square_ORB_front.webp",
+    "rect": [
+     573,
+     607,
+     40,
+     181
+    ]
+   }
+  },
+  "handle|square|BGM": {
+   "full": {
+    "src": "layers/part_handle_square_BGM_full.webp",
+    "rect": [
+     573,
+     607,
+     40,
+     181
+    ]
+   },
+   "front": {
+    "src": "layers/part_handle_square_BGM_front.webp",
+    "rect": [
+     573,
+     607,
+     40,
+     181
+    ]
+   }
+  },
+  "handle|square|MBC": {
+   "full": {
+    "src": "layers/part_handle_square_MBC_full.webp",
+    "rect": [
+     573,
+     607,
+     40,
+     181
+    ]
+   },
+   "front": {
+    "src": "layers/part_handle_square_MBC_front.webp",
+    "rect": [
+     573,
+     607,
+     40,
+     181
+    ]
+   }
+  },
+  "handle|cpull|CH": {
+   "full": {
+    "src": "layers/part_handle_cpull_CH_full.webp",
+    "rect": [
+     574,
+     642,
+     38,
+     111
+    ]
+   },
+   "front": {
+    "src": "layers/part_handle_cpull_CH_front.webp",
+    "rect": [
+     574,
+     642,
+     38,
+     111
+    ]
+   }
+  },
+  "handle|cpull|BSC": {
+   "full": {
+    "src": "layers/part_handle_cpull_BSC_full.webp",
+    "rect": [
+     574,
+     642,
+     38,
+     111
+    ]
+   },
+   "front": {
+    "src": "layers/part_handle_cpull_BSC_front.webp",
+    "rect": [
+     574,
+     642,
+     38,
+     111
+    ]
+   }
+  },
+  "handle|cpull|PN": {
+   "full": {
+    "src": "layers/part_handle_cpull_PN_full.webp",
+    "rect": [
+     574,
+     642,
+     38,
+     111
+    ]
+   },
+   "front": {
+    "src": "layers/part_handle_cpull_PN_front.webp",
+    "rect": [
+     574,
+     642,
+     38,
+     111
+    ]
+   }
+  },
+  "handle|cpull|BN": {
+   "full": {
+    "src": "layers/part_handle_cpull_BN_full.webp",
+    "rect": [
+     574,
+     642,
+     38,
+     111
+    ]
+   },
+   "front": {
+    "src": "layers/part_handle_cpull_BN_front.webp",
+    "rect": [
+     574,
+     642,
+     38,
+     111
+    ]
+   }
+  },
+  "handle|cpull|MBL": {
+   "full": {
+    "src": "layers/part_handle_cpull_MBL_full.webp",
+    "rect": [
+     574,
+     642,
+     38,
+     111
+    ]
+   },
+   "front": {
+    "src": "layers/part_handle_cpull_MBL_front.webp",
+    "rect": [
+     574,
+     642,
+     38,
+     111
+    ]
+   }
+  },
+  "handle|cpull|SB": {
+   "full": {
+    "src": "layers/part_handle_cpull_SB_full.webp",
+    "rect": [
+     574,
+     642,
+     38,
+     111
+    ]
+   },
+   "front": {
+    "src": "layers/part_handle_cpull_SB_front.webp",
+    "rect": [
+     574,
+     642,
+     38,
+     111
+    ]
+   }
+  },
+  "handle|cpull|BR": {
+   "full": {
+    "src": "layers/part_handle_cpull_BR_full.webp",
+    "rect": [
+     574,
+     642,
+     38,
+     111
+    ]
+   },
+   "front": {
+    "src": "layers/part_handle_cpull_BR_front.webp",
+    "rect": [
+     574,
+     642,
+     38,
+     111
+    ]
+   }
+  },
+  "handle|cpull|BBRZ": {
+   "full": {
+    "src": "layers/part_handle_cpull_BBRZ_full.webp",
+    "rect": [
+     574,
+     642,
+     38,
+     111
+    ]
+   },
+   "front": {
+    "src": "layers/part_handle_cpull_BBRZ_front.webp",
+    "rect": [
+     574,
+     642,
+     38,
+     111
+    ]
+   }
+  },
+  "handle|cpull|ORB": {
+   "full": {
+    "src": "layers/part_handle_cpull_ORB_full.webp",
+    "rect": [
+     574,
+     642,
+     38,
+     111
+    ]
+   },
+   "front": {
+    "src": "layers/part_handle_cpull_ORB_front.webp",
+    "rect": [
+     574,
+     642,
+     38,
+     111
+    ]
+   }
+  },
+  "handle|cpull|BGM": {
+   "full": {
+    "src": "layers/part_handle_cpull_BGM_full.webp",
+    "rect": [
+     574,
+     642,
+     38,
+     111
+    ]
+   },
+   "front": {
+    "src": "layers/part_handle_cpull_BGM_front.webp",
+    "rect": [
+     574,
+     642,
+     38,
+     111
+    ]
+   }
+  },
+  "handle|cpull|MBC": {
+   "full": {
+    "src": "layers/part_handle_cpull_MBC_full.webp",
+    "rect": [
+     574,
+     642,
+     38,
+     111
+    ]
+   },
+   "front": {
+    "src": "layers/part_handle_cpull_MBC_front.webp",
+    "rect": [
+     574,
+     642,
+     38,
+     111
+    ]
+   }
+  },
+  "handle|knob|CH": {
+   "full": {
+    "src": "layers/part_handle_knob_CH_full.webp",
+    "rect": [
+     571,
+     677,
+     44,
+     39
+    ]
+   },
+   "front": {
+    "src": "layers/part_handle_knob_CH_front.webp",
+    "rect": [
+     571,
+     677,
+     44,
+     39
+    ]
+   }
+  },
+  "handle|knob|BSC": {
+   "full": {
+    "src": "layers/part_handle_knob_BSC_full.webp",
+    "rect": [
+     571,
+     677,
+     44,
+     39
+    ]
+   },
+   "front": {
+    "src": "layers/part_handle_knob_BSC_front.webp",
+    "rect": [
+     571,
+     677,
+     44,
+     39
+    ]
+   }
+  },
+  "handle|knob|PN": {
+   "full": {
+    "src": "layers/part_handle_knob_PN_full.webp",
+    "rect": [
+     571,
+     677,
+     44,
+     39
+    ]
+   },
+   "front": {
+    "src": "layers/part_handle_knob_PN_front.webp",
+    "rect": [
+     571,
+     677,
+     44,
+     39
+    ]
+   }
+  },
+  "handle|knob|BN": {
+   "full": {
+    "src": "layers/part_handle_knob_BN_full.webp",
+    "rect": [
+     571,
+     677,
+     44,
+     39
+    ]
+   },
+   "front": {
+    "src": "layers/part_handle_knob_BN_front.webp",
+    "rect": [
+     571,
+     677,
+     44,
+     39
+    ]
+   }
+  },
+  "handle|knob|MBL": {
+   "full": {
+    "src": "layers/part_handle_knob_MBL_full.webp",
+    "rect": [
+     571,
+     677,
+     44,
+     39
+    ]
+   },
+   "front": {
+    "src": "layers/part_handle_knob_MBL_front.webp",
+    "rect": [
+     571,
+     677,
+     44,
+     39
+    ]
+   }
+  },
+  "handle|knob|SB": {
+   "full": {
+    "src": "layers/part_handle_knob_SB_full.webp",
+    "rect": [
+     571,
+     677,
+     44,
+     39
+    ]
+   },
+   "front": {
+    "src": "layers/part_handle_knob_SB_front.webp",
+    "rect": [
+     571,
+     677,
+     44,
+     39
+    ]
+   }
+  },
+  "handle|knob|BR": {
+   "full": {
+    "src": "layers/part_handle_knob_BR_full.webp",
+    "rect": [
+     571,
+     677,
+     44,
+     39
+    ]
+   },
+   "front": {
+    "src": "layers/part_handle_knob_BR_front.webp",
+    "rect": [
+     571,
+     677,
+     44,
+     39
+    ]
+   }
+  },
+  "handle|knob|BBRZ": {
+   "full": {
+    "src": "layers/part_handle_knob_BBRZ_full.webp",
+    "rect": [
+     571,
+     677,
+     44,
+     39
+    ]
+   },
+   "front": {
+    "src": "layers/part_handle_knob_BBRZ_front.webp",
+    "rect": [
+     571,
+     677,
+     44,
+     39
+    ]
+   }
+  },
+  "handle|knob|ORB": {
+   "full": {
+    "src": "layers/part_handle_knob_ORB_full.webp",
+    "rect": [
+     571,
+     677,
+     44,
+     39
+    ]
+   },
+   "front": {
+    "src": "layers/part_handle_knob_ORB_front.webp",
+    "rect": [
+     571,
+     677,
+     44,
+     39
+    ]
+   }
+  },
+  "handle|knob|BGM": {
+   "full": {
+    "src": "layers/part_handle_knob_BGM_full.webp",
+    "rect": [
+     571,
+     677,
+     44,
+     39
+    ]
+   },
+   "front": {
+    "src": "layers/part_handle_knob_BGM_front.webp",
+    "rect": [
+     571,
+     677,
+     44,
+     39
+    ]
+   }
+  },
+  "handle|knob|MBC": {
+   "full": {
+    "src": "layers/part_handle_knob_MBC_full.webp",
+    "rect": [
+     571,
+     677,
+     44,
+     39
+    ]
+   },
+   "front": {
+    "src": "layers/part_handle_knob_MBC_front.webp",
+    "rect": [
+     571,
+     677,
+     44,
+     39
+    ]
+   }
+  },
+  "fixtures|std|CH": {
+   "full": {
+    "src": "layers/part_fixtures_std_CH_full.webp",
+    "rect": [
+     113,
+     0,
+     810,
+     1237
+    ]
+   },
+   "front": {
+    "src": "layers/part_fixtures_std_CH_front.webp",
+    "rect": [
+     113,
+     0,
+     810,
+     1237
+    ]
+   }
+  },
+  "fixtures|std|BSC": {
+   "full": {
+    "src": "layers/part_fixtures_std_BSC_full.webp",
+    "rect": [
+     113,
+     0,
+     810,
+     1237
+    ]
+   },
+   "front": {
+    "src": "layers/part_fixtures_std_BSC_front.webp",
+    "rect": [
+     113,
+     0,
+     810,
+     1237
+    ]
+   }
+  },
+  "fixtures|std|PN": {
+   "full": {
+    "src": "layers/part_fixtures_std_PN_full.webp",
+    "rect": [
+     113,
+     0,
+     810,
+     1237
+    ]
+   },
+   "front": {
+    "src": "layers/part_fixtures_std_PN_front.webp",
+    "rect": [
+     113,
+     0,
+     810,
+     1237
+    ]
+   }
+  },
+  "fixtures|std|BN": {
+   "full": {
+    "src": "layers/part_fixtures_std_BN_full.webp",
+    "rect": [
+     113,
+     0,
+     810,
+     1237
+    ]
+   },
+   "front": {
+    "src": "layers/part_fixtures_std_BN_front.webp",
+    "rect": [
+     113,
+     0,
+     810,
+     1237
+    ]
+   }
+  },
+  "fixtures|std|MBL": {
+   "full": {
+    "src": "layers/part_fixtures_std_MBL_full.webp",
+    "rect": [
+     113,
+     0,
+     810,
+     1237
+    ]
+   },
+   "front": {
+    "src": "layers/part_fixtures_std_MBL_front.webp",
+    "rect": [
+     113,
+     0,
+     810,
+     1237
+    ]
+   }
+  },
+  "fixtures|std|SB": {
+   "full": {
+    "src": "layers/part_fixtures_std_SB_full.webp",
+    "rect": [
+     113,
+     0,
+     810,
+     1237
+    ]
+   },
+   "front": {
+    "src": "layers/part_fixtures_std_SB_front.webp",
+    "rect": [
+     113,
+     0,
+     810,
+     1237
+    ]
+   }
+  },
+  "fixtures|std|BR": {
+   "full": {
+    "src": "layers/part_fixtures_std_BR_full.webp",
+    "rect": [
+     113,
+     0,
+     810,
+     1237
+    ]
+   },
+   "front": {
+    "src": "layers/part_fixtures_std_BR_front.webp",
+    "rect": [
+     113,
+     0,
+     810,
+     1237
+    ]
+   }
+  },
+  "fixtures|std|BBRZ": {
+   "full": {
+    "src": "layers/part_fixtures_std_BBRZ_full.webp",
+    "rect": [
+     113,
+     0,
+     810,
+     1237
+    ]
+   },
+   "front": {
+    "src": "layers/part_fixtures_std_BBRZ_front.webp",
+    "rect": [
+     113,
+     0,
+     810,
+     1237
+    ]
+   }
+  },
+  "fixtures|std|ORB": {
+   "full": {
+    "src": "layers/part_fixtures_std_ORB_full.webp",
+    "rect": [
+     113,
+     0,
+     810,
+     1237
+    ]
+   },
+   "front": {
+    "src": "layers/part_fixtures_std_ORB_front.webp",
+    "rect": [
+     113,
+     0,
+     810,
+     1237
+    ]
+   }
+  },
+  "fixtures|std|BGM": {
+   "full": {
+    "src": "layers/part_fixtures_std_BGM_full.webp",
+    "rect": [
+     113,
+     0,
+     810,
+     1237
+    ]
+   },
+   "front": {
+    "src": "layers/part_fixtures_std_BGM_front.webp",
+    "rect": [
+     113,
+     0,
+     810,
+     1237
+    ]
+   }
+  },
+  "fixtures|std|MBC": {
+   "full": {
+    "src": "layers/part_fixtures_std_MBC_full.webp",
+    "rect": [
+     113,
+     0,
+     810,
+     1237
+    ]
+   },
+   "front": {
+    "src": "layers/part_fixtures_std_MBC_front.webp",
+    "rect": [
+     113,
+     0,
+     810,
+     1237
+    ]
+   }
+  },
+  "channel|std|CH": {
+   "full": {
+    "src": "layers/part_channel_std_CH_full.webp",
+    "rect": [
+     129,
+     185,
+     433,
+     1012
+    ]
+   },
+   "front": {
+    "src": "layers/part_channel_std_CH_front.webp",
+    "rect": [
+     129,
+     185,
+     433,
+     1012
+    ]
+   }
+  },
+  "channel|std|BSC": {
+   "full": {
+    "src": "layers/part_channel_std_BSC_full.webp",
+    "rect": [
+     129,
+     185,
+     433,
+     1012
+    ]
+   },
+   "front": {
+    "src": "layers/part_channel_std_BSC_front.webp",
+    "rect": [
+     129,
+     185,
+     433,
+     1012
+    ]
+   }
+  },
+  "channel|std|PN": {
+   "full": {
+    "src": "layers/part_channel_std_PN_full.webp",
+    "rect": [
+     129,
+     185,
+     433,
+     1012
+    ]
+   },
+   "front": {
+    "src": "layers/part_channel_std_PN_front.webp",
+    "rect": [
+     129,
+     185,
+     433,
+     1012
+    ]
+   }
+  },
+  "channel|std|BN": {
+   "full": {
+    "src": "layers/part_channel_std_BN_full.webp",
+    "rect": [
+     129,
+     185,
+     433,
+     1012
+    ]
+   },
+   "front": {
+    "src": "layers/part_channel_std_BN_front.webp",
+    "rect": [
+     129,
+     185,
+     433,
+     1012
+    ]
+   }
+  },
+  "channel|std|MBL": {
+   "full": {
+    "src": "layers/part_channel_std_MBL_full.webp",
+    "rect": [
+     129,
+     185,
+     433,
+     1012
+    ]
+   },
+   "front": {
+    "src": "layers/part_channel_std_MBL_front.webp",
+    "rect": [
+     129,
+     185,
+     433,
+     1012
+    ]
+   }
+  },
+  "channel|std|SB": {
+   "full": {
+    "src": "layers/part_channel_std_SB_full.webp",
+    "rect": [
+     129,
+     185,
+     433,
+     1012
+    ]
+   },
+   "front": {
+    "src": "layers/part_channel_std_SB_front.webp",
+    "rect": [
+     129,
+     185,
+     433,
+     1012
+    ]
+   }
+  },
+  "channel|std|BR": {
+   "full": {
+    "src": "layers/part_channel_std_BR_full.webp",
+    "rect": [
+     129,
+     185,
+     433,
+     1012
+    ]
+   },
+   "front": {
+    "src": "layers/part_channel_std_BR_front.webp",
+    "rect": [
+     129,
+     185,
+     433,
+     1012
+    ]
+   }
+  },
+  "channel|std|BBRZ": {
+   "full": {
+    "src": "layers/part_channel_std_BBRZ_full.webp",
+    "rect": [
+     129,
+     185,
+     433,
+     1012
+    ]
+   },
+   "front": {
+    "src": "layers/part_channel_std_BBRZ_front.webp",
+    "rect": [
+     129,
+     185,
+     433,
+     1012
+    ]
+   }
+  },
+  "channel|std|ORB": {
+   "full": {
+    "src": "layers/part_channel_std_ORB_full.webp",
+    "rect": [
+     129,
+     185,
+     433,
+     1012
+    ]
+   },
+   "front": {
+    "src": "layers/part_channel_std_ORB_front.webp",
+    "rect": [
+     129,
+     185,
+     433,
+     1012
+    ]
+   }
+  },
+  "channel|std|BGM": {
+   "full": {
+    "src": "layers/part_channel_std_BGM_full.webp",
+    "rect": [
+     129,
+     185,
+     433,
+     1012
+    ]
+   },
+   "front": {
+    "src": "layers/part_channel_std_BGM_front.webp",
+    "rect": [
+     129,
+     185,
+     433,
+     1012
+    ]
+   }
+  },
+  "channel|std|MBC": {
+   "full": {
+    "src": "layers/part_channel_std_MBC_full.webp",
+    "rect": [
+     129,
+     185,
+     433,
+     1012
+    ]
+   },
+   "front": {
+    "src": "layers/part_channel_std_MBC_front.webp",
+    "rect": [
+     129,
+     185,
+     433,
+     1012
+    ]
+   }
+  },
+  "frame|framed|CH": {
+   "full": {
+    "src": "layers/part_frame_framed_CH_full.webp",
+    "rect": [
+     131,
+     138,
+     785,
+     1079
+    ]
+   },
+   "front": {
+    "src": "layers/part_frame_framed_CH_front.webp",
+    "rect": [
+     131,
+     138,
+     785,
+     1079
+    ]
+   }
+  },
+  "frame|framed|BSC": {
+   "full": {
+    "src": "layers/part_frame_framed_BSC_full.webp",
+    "rect": [
+     131,
+     138,
+     785,
+     1079
+    ]
+   },
+   "front": {
+    "src": "layers/part_frame_framed_BSC_front.webp",
+    "rect": [
+     131,
+     138,
+     785,
+     1079
+    ]
+   }
+  },
+  "frame|framed|PN": {
+   "full": {
+    "src": "layers/part_frame_framed_PN_full.webp",
+    "rect": [
+     131,
+     138,
+     785,
+     1079
+    ]
+   },
+   "front": {
+    "src": "layers/part_frame_framed_PN_front.webp",
+    "rect": [
+     131,
+     138,
+     785,
+     1079
+    ]
+   }
+  },
+  "frame|framed|BN": {
+   "full": {
+    "src": "layers/part_frame_framed_BN_full.webp",
+    "rect": [
+     131,
+     138,
+     785,
+     1079
+    ]
+   },
+   "front": {
+    "src": "layers/part_frame_framed_BN_front.webp",
+    "rect": [
+     131,
+     138,
+     785,
+     1079
+    ]
+   }
+  },
+  "frame|framed|MBL": {
+   "full": {
+    "src": "layers/part_frame_framed_MBL_full.webp",
+    "rect": [
+     131,
+     138,
+     785,
+     1079
+    ]
+   },
+   "front": {
+    "src": "layers/part_frame_framed_MBL_front.webp",
+    "rect": [
+     131,
+     138,
+     785,
+     1079
+    ]
+   }
+  },
+  "frame|framed|SB": {
+   "full": {
+    "src": "layers/part_frame_framed_SB_full.webp",
+    "rect": [
+     131,
+     138,
+     785,
+     1079
+    ]
+   },
+   "front": {
+    "src": "layers/part_frame_framed_SB_front.webp",
+    "rect": [
+     131,
+     138,
+     785,
+     1079
+    ]
+   }
+  },
+  "frame|framed|BR": {
+   "full": {
+    "src": "layers/part_frame_framed_BR_full.webp",
+    "rect": [
+     131,
+     138,
+     785,
+     1079
+    ]
+   },
+   "front": {
+    "src": "layers/part_frame_framed_BR_front.webp",
+    "rect": [
+     131,
+     138,
+     785,
+     1079
+    ]
+   }
+  },
+  "frame|framed|BBRZ": {
+   "full": {
+    "src": "layers/part_frame_framed_BBRZ_full.webp",
+    "rect": [
+     131,
+     138,
+     785,
+     1079
+    ]
+   },
+   "front": {
+    "src": "layers/part_frame_framed_BBRZ_front.webp",
+    "rect": [
+     131,
+     138,
+     785,
+     1079
+    ]
+   }
+  },
+  "frame|framed|ORB": {
+   "full": {
+    "src": "layers/part_frame_framed_ORB_full.webp",
+    "rect": [
+     131,
+     138,
+     785,
+     1079
+    ]
+   },
+   "front": {
+    "src": "layers/part_frame_framed_ORB_front.webp",
+    "rect": [
+     131,
+     138,
+     785,
+     1079
+    ]
+   }
+  },
+  "frame|framed|BGM": {
+   "full": {
+    "src": "layers/part_frame_framed_BGM_full.webp",
+    "rect": [
+     131,
+     138,
+     785,
+     1079
+    ]
+   },
+   "front": {
+    "src": "layers/part_frame_framed_BGM_front.webp",
+    "rect": [
+     131,
+     138,
+     785,
+     1079
+    ]
+   }
+  },
+  "frame|framed|MBC": {
+   "full": {
+    "src": "layers/part_frame_framed_MBC_full.webp",
+    "rect": [
+     131,
+     138,
+     785,
+     1079
+    ]
+   },
+   "front": {
+    "src": "layers/part_frame_framed_MBC_front.webp",
+    "rect": [
+     131,
+     138,
+     785,
+     1079
+    ]
+   }
+  },
+  "frame|grid|CH": {
+   "full": {
+    "src": "layers/part_frame_grid_CH_full.webp",
+    "rect": [
+     131,
+     138,
+     785,
+     1079
+    ]
+   },
+   "front": {
+    "src": "layers/part_frame_grid_CH_front.webp",
+    "rect": [
+     131,
+     138,
+     785,
+     1079
+    ]
+   }
+  },
+  "frame|grid|BSC": {
+   "full": {
+    "src": "layers/part_frame_grid_BSC_full.webp",
+    "rect": [
+     131,
+     138,
+     785,
+     1079
+    ]
+   },
+   "front": {
+    "src": "layers/part_frame_grid_BSC_front.webp",
+    "rect": [
+     131,
+     138,
+     785,
+     1079
+    ]
+   }
+  },
+  "frame|grid|PN": {
+   "full": {
+    "src": "layers/part_frame_grid_PN_full.webp",
+    "rect": [
+     131,
+     138,
+     785,
+     1079
+    ]
+   },
+   "front": {
+    "src": "layers/part_frame_grid_PN_front.webp",
+    "rect": [
+     131,
+     138,
+     785,
+     1079
+    ]
+   }
+  },
+  "frame|grid|BN": {
+   "full": {
+    "src": "layers/part_frame_grid_BN_full.webp",
+    "rect": [
+     131,
+     138,
+     785,
+     1079
+    ]
+   },
+   "front": {
+    "src": "layers/part_frame_grid_BN_front.webp",
+    "rect": [
+     131,
+     138,
+     785,
+     1079
+    ]
+   }
+  },
+  "frame|grid|MBL": {
+   "full": {
+    "src": "layers/part_frame_grid_MBL_full.webp",
+    "rect": [
+     131,
+     138,
+     785,
+     1079
+    ]
+   },
+   "front": {
+    "src": "layers/part_frame_grid_MBL_front.webp",
+    "rect": [
+     131,
+     138,
+     785,
+     1079
+    ]
+   }
+  },
+  "frame|grid|SB": {
+   "full": {
+    "src": "layers/part_frame_grid_SB_full.webp",
+    "rect": [
+     131,
+     138,
+     785,
+     1079
+    ]
+   },
+   "front": {
+    "src": "layers/part_frame_grid_SB_front.webp",
+    "rect": [
+     131,
+     138,
+     785,
+     1079
+    ]
+   }
+  },
+  "frame|grid|BR": {
+   "full": {
+    "src": "layers/part_frame_grid_BR_full.webp",
+    "rect": [
+     131,
+     138,
+     785,
+     1079
+    ]
+   },
+   "front": {
+    "src": "layers/part_frame_grid_BR_front.webp",
+    "rect": [
+     131,
+     138,
+     785,
+     1079
+    ]
+   }
+  },
+  "frame|grid|BBRZ": {
+   "full": {
+    "src": "layers/part_frame_grid_BBRZ_full.webp",
+    "rect": [
+     131,
+     138,
+     785,
+     1079
+    ]
+   },
+   "front": {
+    "src": "layers/part_frame_grid_BBRZ_front.webp",
+    "rect": [
+     131,
+     138,
+     785,
+     1079
+    ]
+   }
+  },
+  "frame|grid|ORB": {
+   "full": {
+    "src": "layers/part_frame_grid_ORB_full.webp",
+    "rect": [
+     131,
+     138,
+     785,
+     1079
+    ]
+   },
+   "front": {
+    "src": "layers/part_frame_grid_ORB_front.webp",
+    "rect": [
+     131,
+     138,
+     785,
+     1079
+    ]
+   }
+  },
+  "frame|grid|BGM": {
+   "full": {
+    "src": "layers/part_frame_grid_BGM_full.webp",
+    "rect": [
+     131,
+     138,
+     785,
+     1079
+    ]
+   },
+   "front": {
+    "src": "layers/part_frame_grid_BGM_front.webp",
+    "rect": [
+     131,
+     138,
+     785,
+     1079
+    ]
+   }
+  },
+  "frame|grid|MBC": {
+   "full": {
+    "src": "layers/part_frame_grid_MBC_full.webp",
+    "rect": [
+     131,
+     138,
+     785,
+     1079
+    ]
+   },
+   "front": {
+    "src": "layers/part_frame_grid_MBC_front.webp",
+    "rect": [
+     131,
+     138,
+     785,
+     1079
+    ]
+   }
+  }
+ },
+ "options": {
+  "style": [
+   {
+    "id": "clamps",
+    "label": "Frameless, clamps",
+    "note": "Panel held by clamps at the wall and curb"
+   },
+   {
+    "id": "channel",
+    "label": "Frameless, U-channel",
+    "note": "Panel set in a metal U-channel along wall and curb"
+   },
+   {
+    "id": "framed",
+    "label": "Framed, slim profile",
+    "note": "Slim metal frame around door and panel"
+   },
+   {
+    "id": "grid",
+    "label": "Framed with grid",
+    "note": "Steel-look frame with two horizontal bars"
+   }
+  ],
+  "glass": [
+   {
+    "id": "clear",
+    "label": "Clear",
+    "blur": "none"
+   },
+   {
+    "id": "low_iron",
+    "label": "Low-iron",
+    "blur": "none"
+   },
+   {
+    "id": "etched",
+    "label": "Acid-etched",
+    "blur": "etch"
+   },
+   {
+    "id": "fluted",
+    "label": "Fluted",
+    "blur": "flute"
+   },
+   {
+    "id": "reeded",
+    "label": "Reeded",
+    "blur": "reed"
+   },
+   {
+    "id": "rain",
+    "label": "Rain",
+    "blur": "rain"
+   },
+   {
+    "id": "grey",
+    "label": "Grey tint",
+    "blur": "none"
+   },
+   {
+    "id": "bronze",
+    "label": "Bronze tint",
+    "blur": "none"
+   },
+   {
+    "id": "band",
+    "label": "Etched band",
+    "blur": "etch"
+   },
+   {
+    "id": "gradient",
+    "label": "Gradient etch",
+    "blur": "etch"
+   }
+  ],
+  "hinge": [
+   {
+    "id": "geneva",
+    "label": "CRL Geneva, wall mount (GEN044)"
+   },
+   {
+    "id": "pinnacle",
+    "label": "CRL Pinnacle, wall mount (P1N037)"
+   },
+   {
+    "id": "cologne",
+    "label": "CRL Cologne, wall mount"
+   },
+   {
+    "id": "melbourne",
+    "label": "CRL Melbourne, wall mount (MEL044)"
+   }
+  ],
+  "handle": [
+   {
+    "id": "lp8x8",
+    "label": "CRL 8 in ladder pull, back-to-back (LP8X8)"
+   },
+   {
+    "id": "lp36",
+    "label": "CRL 36 in ladder pull, 24 in centres (LP36)"
+   },
+   {
+    "id": "square",
+    "label": "Square ladder pull, 12 in (check stock)"
+   },
+   {
+    "id": "cpull",
+    "label": "6 in back-to-back C pull"
+   },
+   {
+    "id": "knob",
+    "label": "Back-to-back knob"
+   }
+  ],
+  "finish": [
+   {
+    "id": "CH",
+    "label": "Polished Chrome (CH)",
+    "swatch": "#c4c5c7"
+   },
+   {
+    "id": "BSC",
+    "label": "Brushed Satin Chrome (BSC)",
+    "swatch": "#c4c5c7"
+   },
+   {
+    "id": "PN",
+    "label": "Polished Nickel (PN)",
+    "swatch": "#dad1c4"
+   },
+   {
+    "id": "BN",
+    "label": "Brushed Nickel (BN)",
+    "swatch": "#d4cdc0"
+   },
+   {
+    "id": "MBL",
+    "label": "Matte Black (MBL)",
+    "swatch": "#242424"
+   },
+   {
+    "id": "SB",
+    "label": "Satin Brass (SB)",
+    "swatch": "#ead1a2"
+   },
+   {
+    "id": "BR",
+    "label": "Polished Brass (BR)",
+    "swatch": "#f5dfaa"
+   },
+   {
+    "id": "BBRZ",
+    "label": "Brushed Bronze (BBRZ)",
+    "swatch": "#b5997c"
+   },
+   {
+    "id": "ORB",
+    "label": "Oil Rubbed Bronze",
+    "swatch": "#55453c"
+   },
+   {
+    "id": "BGM",
+    "label": "Brushed Gun Metal (BGM)",
+    "swatch": "#7c7c7e"
+   },
+   {
+    "id": "MBC",
+    "label": "Matte Brushed Copper (MBC)",
+    "swatch": "#ddb399"
+   }
+  ],
+  "wall": [
+   {
+    "id": "zellige_white",
+    "label": "Zellige 4x4, warm white",
+    "swatch": [
+     "#f8f7f2",
+     "#efece5"
+    ]
+   },
+   {
+    "id": "zellige_sage",
+    "label": "Zellige 2x6 vertical, sage",
+    "swatch": [
+     "#aab8aa",
+     "#95a697"
+    ]
+   },
+   {
+    "id": "zellige_terracotta",
+    "label": "Zellige 4x4, terracotta",
+    "swatch": [
+     "#d4a27e",
+     "#c48e6f"
+    ]
+   },
+   {
+    "id": "calacatta",
+    "label": "Porcelain 24x48, Calacatta look",
+    "swatch": [
+     "#f3f2ef",
+     "#adaaa4"
+    ]
+   },
+   {
+    "id": "onyx",
+    "label": "Porcelain slab 48x96, honey onyx look",
+    "swatch": [
+     "#ecd4ad",
+     "#bc956f"
+    ]
+   },
+   {
+    "id": "microcement",
+    "label": "Microcement, warm greige",
+    "swatch": [
+     "#d1cbc2",
+     "#c5bfb5"
+    ]
+   },
+   {
+    "id": "subway_white",
+    "label": "Subway 3x6, white gloss",
+    "swatch": [
+     "#f7f7f5",
+     "#f3f3f1"
+    ]
+   },
+   {
+    "id": "green_stack",
+    "label": "Deep green 3x12 vertical stack",
+    "swatch": [
+     "#4b6559",
+     "#3f5950"
+    ]
+   }
+  ],
+  "floor": [
+   {
+    "id": "stone_24",
+    "label": "Porcelain 24x24, warm stone",
+    "swatch": [
+     "#c0bcb3",
+     "#b6b1aa"
+    ]
+   },
+   {
+    "id": "checker",
+    "label": "Checkerboard 8x8, cream and terracotta",
+    "swatch": [
+     "#ece6d8",
+     "#cb9979"
+    ]
+   },
+   {
+    "id": "marble_mosaic",
+    "label": "Marble mosaic 2x2",
+    "swatch": [
+     "#e7e6e3",
+     "#f1f0ed"
+    ]
+   },
+   {
+    "id": "microcement",
+    "label": "Microcement, warm greige",
+    "swatch": [
+     "#d1cbc2",
+     "#c5bfb5"
+    ]
+   },
+   {
+    "id": "same",
+    "label": "Same as the walls (tile drenching)",
+    "swatch": null
+   }
+  ]
+ },
+ "poster": "poster.webp",
+ "stamp": 1796623464
+}
