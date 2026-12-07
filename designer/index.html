@@ -20,25 +20,30 @@
   --ease:cubic-bezier(.2,.7,.1,1);
 }
 *{box-sizing:border-box}
-html,body{height:100%}
+/* Phones: the page scrolls. The picture gets the screen first, sized so the tabs and swatches still show under it;
+   the fine print and buttons sit just below. (Locking everything into one screen squeezed the picture on iPhones
+   with Safari's bars showing or larger text.) Wide screens lock to one screen in the media query at the bottom. */
 body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.4;-webkit-font-smoothing:antialiased;
-  display:flex;flex-direction:column;height:100svh;overflow:hidden}
+  -webkit-text-size-adjust:100%;text-size-adjust:100%;display:flex;flex-direction:column;min-height:100svh}
 a{color:inherit;text-decoration:none}
 button{font:inherit;color:inherit}
 h1,h2,p{margin:0}
 
-.mockbar{flex:none;padding:3px 12px;background:var(--ink);color:var(--lowiron);font-size:11px;letter-spacing:.08em;text-transform:uppercase;text-align:center}
-.top{flex:none;display:flex;align-items:center;justify-content:space-between;gap:10px;height:54px;padding:0 14px;background:rgba(245,248,247,.96);border-bottom:1px solid var(--rule)}
+.mockbar{flex:none;padding:3px 12px;background:var(--ink);color:var(--lowiron);font-size:11px;letter-spacing:.08em;text-transform:uppercase;text-align:center;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.top{flex:none;display:flex;align-items:center;justify-content:space-between;gap:10px;height:50px;padding:0 14px;background:rgba(245,248,247,.96);border-bottom:1px solid var(--rule)}
 .top .logo img{height:28px;width:auto;display:block}
 .top .back{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);padding:12px 4px}
 
 .app{flex:1;min-height:0;display:flex;flex-direction:column}
-.stage{position:relative;flex:1;min-height:0;display:flex;align-items:center;justify-content:center;background:#e9eceb;overflow:hidden}
+/* 252px = the bar, header, tabs and one row of swatches. Never smaller than 60% of the screen width, never wider than the screen. */
+.stage{position:relative;flex:none;height:clamp(60vw,calc(100svh - 252px),125vw);display:flex;align-items:center;justify-content:center;background:#e9eceb;overflow:hidden}
 .stage .frame{position:relative;height:100%;aspect-ratio:4/5;max-width:100%}
 .stage img.poster,.stage canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;display:block}
 .stage canvas{opacity:0;transition:opacity .35s var(--ease)}
 .stage canvas.ready{opacity:1}
 .tag{position:absolute;left:10px;bottom:10px;max-width:calc(100% - 20px);padding:6px 10px;background:rgba(16,20,23,.82);color:var(--lowiron);font-size:12px;letter-spacing:.06em;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
   backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);pointer-events:none}
 .tag b{font-weight:600;color:#fff}
 .busy{position:absolute;right:10px;top:10px;width:26px;height:26px;border:3px solid rgba(255,255,255,.55);border-top-color:var(--pop);border-radius:50%;
@@ -55,7 +60,7 @@ h1,h2,p{margin:0}
 .tabs button[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--pop)}
 .tabs button[hidden]{display:none}
 .pick{padding:10px 0 4px}
-.pick .now{padding:0 14px 8px;font-size:13px;color:var(--ink2);min-height:26px}
+.pick .now{display:none;padding:0 14px 8px;font-size:13px;color:var(--ink2);min-height:26px}   /* phones: the picture's label and the bold swatch already say it */
 .pick .now b{font-weight:600;color:var(--ink)}
 .chips{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x proximity;padding:2px 14px 10px;scrollbar-width:none}
 .chips::-webkit-scrollbar{display:none}
@@ -67,9 +72,10 @@ h1,h2,p{margin:0}
 .chip:focus-visible .sw{outline:3px solid var(--seafoam);outline-offset:2px}
 .chip svg{width:56px;height:56px}
 
-.cta{display:flex;gap:8px;padding:8px 14px 12px}
-.cta a,.cta button{flex:1;min-height:48px;display:flex;align-items:center;justify-content:center;gap:8px;border:1.5px solid var(--ink);background:var(--paper);
-  font-family:var(--display);font-weight:800;font-stretch:112%;font-size:13px;letter-spacing:.08em;text-transform:uppercase;cursor:pointer}
+/* Labels never break; if both buttons can't fit side by side they stack, each full width. */
+.cta{display:flex;flex-wrap:wrap;gap:8px;padding:8px 14px 12px}
+.cta a,.cta button{flex:1 1 130px;min-height:48px;padding:0 12px;display:flex;align-items:center;justify-content:center;gap:8px;border:1.5px solid var(--ink);background:var(--paper);
+  font-family:var(--display);font-weight:800;font-stretch:100%;font-size:13px;letter-spacing:.05em;text-transform:uppercase;white-space:nowrap;cursor:pointer}
 .cta .go{background:var(--pop);border-color:var(--pop);color:var(--ink)}
 .fine{padding:0 14px 10px;font-size:11px;color:var(--mute)}
 
@@ -88,10 +94,14 @@ h1,h2,p{margin:0}
 .g-band{background:linear-gradient(transparent 0 34%,rgba(250,252,252,.7) 34% 64%,transparent 64%)}
 .g-gradient{background:linear-gradient(0deg,rgba(250,252,252,.8),rgba(250,252,252,.5) 45%,transparent 75%)}
 
+.mockbar .more{display:none}
+@media (min-width:600px){ .mockbar .more{display:inline} }
 @media (min-width:900px){
-  body{font-size:17px}
+  body{font-size:17px;height:100svh;overflow:hidden}
   .app{flex-direction:row}
-  .stage{flex:1.3}
+  .stage{flex:1.3;height:auto;min-height:0}
+  .pick .now{display:block}
+  .cta a,.cta button{font-stretch:112%;letter-spacing:.08em}
   .sheet{flex:1;max-width:520px;border-top:0;border-left:1px solid var(--rule);display:flex;flex-direction:column;overflow-y:auto}
   .chips{flex-wrap:wrap;overflow:visible}
   .pick{flex:1}
@@ -100,7 +110,7 @@ h1,h2,p{margin:0}
 </style>
 </head>
 <body>
-<div class="mockbar" role="note">Mockup for review · Renderings are close approximations</div>
+<div class="mockbar" role="note">Mockup for review<span class="more"> · Renderings are close approximations</span></div>
 <div class="top">
   <a class="logo" href="../"><img src="../img/logo-dark.png" alt="Cutting Edge Glass, back to the site"></a>
   <a class="back" href="../">← Site</a>
@@ -122,7 +132,7 @@ h1,h2,p{margin:0}
       <p class="now" id="now"></p>
       <div class="chips" id="chips" role="radiogroup"></div>
     </div>
-    <p class="fine" id="fine">Hardware follows C.R. Laurence lines. Exact parts and finishes are confirmed when we measure.</p>
+    <p class="fine" id="fine">Pictures are close approximations. Hardware follows C.R. Laurence lines. Exact parts and finishes are confirmed when we measure.</p>
     <div class="cta">
       <button type="button" id="save">Save picture</button>
       <a class="go" id="text" href="#">Text this design</a>
